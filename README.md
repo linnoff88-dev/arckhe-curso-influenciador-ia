@@ -1,4 +1,4 @@
-﻿# Influenciador IA em 21 Dias v6.2
+# Influenciador IA em 21 Dias v6.2
 
 <div align="center">
   <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
@@ -6,9 +6,9 @@
 </div>
 
 
-Curso gratuito INEMA.CLUB: 24 aulas, oito mÃ³dulos. PreparaÃ§Ã£o de personagem adulta original, identidade, sete referÃªncias, imagem-base, trÃªs cenas, vÃ­deo de movimento, carrossel, conta, trÃªs pilares e reserva. ExecuÃ§Ã£o: 21 publicaÃ§Ãµes editoriais em dias reais mais uma oferta adicional, total22. O aluno produz e publica; nenhum perfil foi operado na criaÃ§Ã£o deste curso.
+Curso gratuito ARCKHÉ AI: 24 aulas, oito mÃ³dulos. PreparaÃ§Ã£o de personagem adulta original, identidade, sete referÃªncias, imagem-base, trÃªs cenas, vÃ­deo de movimento, carrossel, conta, trÃªs pilares e reserva. ExecuÃ§Ã£o: 21 publicaÃ§Ãµes editoriais em dias reais mais uma oferta adicional, total22. O aluno produz e publica; nenhum perfil foi operado na criaÃ§Ã£o deste curso.
 
-28â€“42 horas de trabalho distribuÃ­das pela preparaÃ§Ã£o e pelos 21 dias, alÃ©m de filas e Ãºltima observaÃ§Ã£o apÃ³s publicaÃ§Ã£o. CalendÃ¡rio preenchido nÃ£o significa desafio executado. NÃ£o hÃ¡ promessa de seguidores, clientes ou renda. Uma oferta pode ser estudo fictÃ­cio claramente identificado, sem parceria ou cobranÃ§a. Cursos INEMA sÃ£o gratuitos.
+28â€“42 horas de trabalho distribuÃ­das pela preparaÃ§Ã£o e pelos 21 dias, alÃ©m de filas e Ãºltima observaÃ§Ã£o apÃ³s publicaÃ§Ã£o. CalendÃ¡rio preenchido nÃ£o significa desafio executado. NÃ£o hÃ¡ promessa de seguidores, clientes ou renda. Uma oferta pode ser estudo fictÃ­cio claramente identificado, sem parceria ou cobranÃ§a. Cursos ARCKHÉ sÃ£o gratuitos.
 
 Lia Lume Ã© uma personagem adulta fictÃ­cia. Sofia31 designer e Artur59 fotÃ³grafo sÃ£o leitores fictÃ­cios. Imagens criadas no recurso nativo do Codex solicitado pelo usuÃ¡rio, sem seletor ou confirmaÃ§Ã£o da versÃ£o2.5. NÃ£o houve substituiÃ§Ã£o por gerador externo.
 
@@ -18,7 +18,7 @@ ReconstruÃ§Ã£o: python3 montar-apoio.py; python3 montar.py.
 
 ## English / EspaÃ±ol
 
-[English](https://inematds.github.io/curso-influenciador-ia/en/) Â· [EspaÃ±ol](https://inematds.github.io/curso-influenciador-ia/es/)
+[English](https://linnoff88-dev.github.io/ Â· [EspaÃ±ol](https://linnoff88-dev.github.io/
 
 Textos traduzidos com GPT-6 Luna por subagentes nativos da assinatura Codex, sem API externa. IlustraÃ§Ãµes originais compartilhadas; progresso e anotaÃ§Ãµes separados por idioma.
 
@@ -34,13 +34,13 @@ Requer Python/BeautifulSoup e os pacotes locais Babel/Playwright indicados nos s
 
 EvidÃªncias em `context/validacao-i18n.md`. RevisÃµes por agentes sÃ£o simuladas, nÃ£o testes com alunos reais.
 
-<!-- inema-backlink:v1 -->
-## Mais no INEMA.CLUB
+<!-- ARCKHÉ-backlink:v1 -->
+## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://www.inema.club/cursos/301-influenciador-ia-em-21-dias/)
-- [Guia: como aprender inteligÃªncia artificial](https://www.inema.club/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://www.inema.club/cursos/)
-<!-- /inema-backlink:v1 -->
+- [Ficha completa deste curso](https://www.ARCKHÉ AI/cursos/301-influenciador-ia-em-21-dias/)
+- [Guia: como aprender inteligÃªncia artificial](https://www.ARCKHÉ AI/aprender-inteligencia-artificial/)
+- [Todos os cursos](https://www.ARCKHÉ AI/cursos/)
+<!-- /ARCKHÉ-backlink:v1 -->
 
 ---
 
