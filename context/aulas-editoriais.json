@@ -2,65 +2,65 @@
   {
     "titulo": "Defina uma personagem original e transparente",
     "entrega": "escrever a identidade e os limites da sua personagem virtual",
-    "dor": "Um rosto convincente pode chamar atenção, mas não explica quem está falando nem por que o perfil existe.",
+    "dor": "Um rosto convincente pode chamar atençêo, mas nêo explica quem está falando nem por que o perfil existe.",
     "antes": "Criar um rosto e apresentá-lo como pessoa real com experiências inventadas.",
-    "depois": "Definir uma personagem adulta original, sua função e sua natureza virtual.",
+    "depois": "Definir uma personagem adulta original, sua funçêo e sua natureza virtual.",
     "campos": [
       "Identidade: Lia Lume, adulta e fictícia",
-      "Função: ideias para espaços criativos",
+      "Funçêo: ideias para espaços criativos",
       "Entrega: 21 posts editoriais e um post de oferta"
     ],
     "passos": [
       "Escreva nome, aparência adulta e tema da personagem.",
-      "Registre o que ela pode e não pode afirmar.",
+      "Registre o que ela pode e nêo pode afirmar.",
       "Anote a entrega de 22 publicações e o tempo disponível."
     ],
-    "pronto": "a ficha define identidade, função, limites e escopo do desafio",
-    "q": "Qual apresentação é adequada ao perfil de Lia Lume?",
+    "pronto": "a ficha define identidade, funçêo, limites e escopo do desafio",
+    "q": "Qual apresentaçêo é adequada ao perfil de Lia Lume?",
     "opcoes": [
       "Personagem virtual criada com IA para apresentar ideias ilustradas",
       "Pessoa real que testou todos os produtos mostrados nas imagens",
       "Especialista com diplomas e experiências que ninguém verificou"
     ],
     "correta": 0,
-    "observacao": "Lia Lume é uma personagem adulta fictícia em ilustração estilizada. A imagem apresenta a identidade visual do caso didático.",
-    "ex1": "Sofia escreve a função antes de escolher efeitos.",
+    "observacao": "Lia Lume é uma personagem adulta fictícia em ilustraçêo estilizada. A imagem apresenta a identidade visual do caso didático.",
+    "ex1": "Sofia escreve a funçêo antes de escolher efeitos.",
     "ex2": "Artur distingue uma cena ilustrada de um acontecimento fotografado.",
     "calma": "Se o tema depender de experiência real, use sua própria experiência identificada ou escolha uma proposta ilustrativa que consiga sustentar.",
-    "confira": "Definir uma personagem adulta original, sua função e sua natureza virtual.",
+    "confira": "Definir uma personagem adulta original, sua funçêo e sua natureza virtual.",
     "tarefa": "Defina uma personagem original e transparente",
     "resumo": [
       "Identidade: Lia Lume, adulta e fictícia",
-      "Função: ideias para espaços criativos",
+      "Funçêo: ideias para espaços criativos",
       "Entrega: 21 posts editoriais e um post de oferta"
     ],
-    "tempo_pratica": "Reserve 10 minutos para este recorte. Produção, publicação e acompanhamento exigem tempo adicional.",
-    "molde": "Projeto: Lia Lume ou sua personagem\nAula: Defina uma personagem original e transparente\nIdentidade: Lia Lume, adulta e fictícia — <sua decisão>\nFunção: ideias para espaços criativos — <sua decisão>\nEntrega: 21 posts editoriais e um post de oferta — <sua decisão>\nEvidência ou arquivo:\nPróxima ação:\nPendência:",
+    "tempo_pratica": "Reserve 10 minutos para este recorte. Produçêo, publicaçêo e acompanhamento exigem tempo adicional.",
+    "molde": "Projeto: Lia Lume ou sua personagem\nAula: Defina uma personagem original e transparente\nIdentidade: Lia Lume, adulta e fictícia — <sua decisêo>\nFunçêo: ideias para espaços criativos — <sua decisêo>\nEntrega: 21 posts editoriais e um post de oferta — <sua decisêo>\nEvidência ou arquivo:\nPróxima açêo:\nPendência:",
     "cartoes": [
       [
-        "Qual apresentação é adequada ao perfil de Lia Lume?",
+        "Qual apresentaçêo é adequada ao perfil de Lia Lume?",
         "Personagem virtual criada com IA para apresentar ideias ilustradas"
       ],
       [
-        "Qual decisão orienta esta etapa?",
-        "Definir uma personagem adulta original, sua função e sua natureza virtual."
+        "Qual decisêo orienta esta etapa?",
+        "Definir uma personagem adulta original, sua funçêo e sua natureza virtual."
       ],
       [
         "Qual evidência encerra a prática?",
-        "a ficha define identidade, função, limites e escopo do desafio"
+        "a ficha define identidade, funçêo, limites e escopo do desafio"
       ]
     ]
   },
   {
-    "titulo": "Separe identificação de IA e identificação publicitária",
+    "titulo": "Separe identificaçêo de IA e identificaçêo publicitária",
     "entrega": "preparar dois avisos claros para situações diferentes",
-    "dor": "Dizer que uma imagem usa IA não informa, por si só, se existe pagamento, comissão ou outra relação comercial.",
-    "antes": "Usar apenas o aviso de IA para esconder uma indicação remunerada.",
-    "depois": "Identificar a personagem virtual e, separadamente, a relação comercial existente.",
+    "dor": "Dizer que uma imagem usa IA nêo informa, por si só, se existe pagamento, comissêo ou outra relaçêo comercial.",
+    "antes": "Usar apenas o aviso de IA para esconder uma indicaçêo remunerada.",
+    "depois": "Identificar a personagem virtual e, separadamente, a relaçêo comercial existente.",
     "campos": [
       "IA: personagem virtual criada com IA",
       "Estudo: oferta fictícia sem parceria comercial",
-      "Relação real: publicidade e vínculo identificados"
+      "Relaçêo real: publicidade e vínculo identificados"
     ],
     "passos": [
       "Escreva o aviso de personagem virtual para seu perfil.",
@@ -68,34 +68,34 @@
       "Anote onde conferirá os controles da rede escolhida."
     ],
     "pronto": "dois modelos distinguem origem sintética e natureza comercial",
-    "q": "Uma publicação tem personagem IA e comissão por indicação. O que precisa ficar claro?",
+    "q": "Uma publicaçêo tem personagem IA e comissêo por indicaçêo. O que precisa ficar claro?",
     "opcoes": [
       "Apenas que a imagem foi gerada com inteligência artificial",
-      "A natureza virtual e a relação comercial remunerada",
+      "A natureza virtual e a relaçêo comercial remunerada",
       "Somente o nome do produto para a legenda ficar curta"
     ],
     "correta": 1,
-    "observacao": "O cartão sem texto é uma metáfora de identificação. Os avisos legíveis estão escritos na ficha da aula.",
+    "observacao": "O cartêo sem texto é uma metáfora de identificaçêo. Os avisos legíveis estêo escritos na ficha da aula.",
     "ex1": "Sofia prepara avisos diferentes para IA e publicidade.",
     "ex2": "Artur confere o que um leitor consegue perceber sem abrir mais texto.",
-    "calma": "Se não houver parceria, não invente patrocinador. Um estudo pode demonstrar sua capacidade quando está claramente identificado.",
-    "confira": "Identificar a personagem virtual e, separadamente, a relação comercial existente.",
-    "tarefa": "Separe identificação de IA e identificação publicitária",
+    "calma": "Se nêo houver parceria, nêo invente patrocinador. Um estudo pode demonstrar sua capacidade quando está claramente identificado.",
+    "confira": "Identificar a personagem virtual e, separadamente, a relaçêo comercial existente.",
+    "tarefa": "Separe identificaçêo de IA e identificaçêo publicitária",
     "resumo": [
       "IA: personagem virtual criada com IA",
       "Estudo: oferta fictícia sem parceria comercial",
-      "Relação real: publicidade e vínculo identificados"
+      "Relaçêo real: publicidade e vínculo identificados"
     ],
-    "tempo_pratica": "Reserve 10 minutos para este recorte. Produção, publicação e acompanhamento exigem tempo adicional.",
-    "molde": "Projeto: Lia Lume ou sua personagem\nAula: Separe identificação de IA e identificação publicitária\nIA: personagem virtual criada com IA — <sua decisão>\nEstudo: oferta fictícia sem parceria comercial — <sua decisão>\nRelação real: publicidade e vínculo identificados — <sua decisão>\nEvidência ou arquivo:\nPróxima ação:\nPendência:",
+    "tempo_pratica": "Reserve 10 minutos para este recorte. Produçêo, publicaçêo e acompanhamento exigem tempo adicional.",
+    "molde": "Projeto: Lia Lume ou sua personagem\nAula: Separe identificaçêo de IA e identificaçêo publicitária\nIA: personagem virtual criada com IA — <sua decisêo>\nEstudo: oferta fictícia sem parceria comercial — <sua decisêo>\nRelaçêo real: publicidade e vínculo identificados — <sua decisêo>\nEvidência ou arquivo:\nPróxima açêo:\nPendência:",
     "cartoes": [
       [
-        "Uma publicação tem personagem IA e comissão por indicação. O que precisa ficar claro?",
-        "A natureza virtual e a relação comercial remunerada"
+        "Uma publicaçêo tem personagem IA e comissêo por indicaçêo. O que precisa ficar claro?",
+        "A natureza virtual e a relaçêo comercial remunerada"
       ],
       [
-        "Qual decisão orienta esta etapa?",
-        "Identificar a personagem virtual e, separadamente, a relação comercial existente."
+        "Qual decisêo orienta esta etapa?",
+        "Identificar a personagem virtual e, separadamente, a relaçêo comercial existente."
       ],
       [
         "Qual evidência encerra a prática?",
@@ -105,8 +105,8 @@
   },
   {
     "titulo": "Confira referências, direitos e dados pessoais",
-    "entrega": "montar uma ficha de origem dos materiais antes da geração",
-    "dor": "Uma referência encontrada na internet pode inspirar análise, mas não oferece automaticamente permissão para copiar rosto, voz ou obra.",
+    "entrega": "montar uma ficha de origem dos materiais antes da geraçêo",
+    "dor": "Uma referência encontrada na internet pode inspirar análise, mas nêo oferece automaticamente permissêo para copiar rosto, voz ou obra.",
     "antes": "Copiar rosto e voz de alguém porque o perfil será chamado de personagem.",
     "depois": "Usar identidade original e materiais com origem e permissões conferidas.",
     "campos": [
@@ -116,21 +116,21 @@
     ],
     "passos": [
       "Liste imagens, voz, música e fontes que pretende usar.",
-      "Registre origem e permissão de cada material.",
-      "Substitua itens sem autorização ou mantenha a geração pendente."
+      "Registre origem e permissêo de cada material.",
+      "Substitua itens sem autorizaçêo ou mantenha a geraçêo pendente."
     ],
     "pronto": "a ficha mostra materiais permitidos e pendências antes de usar referências",
-    "q": "Você não sabe se pode usar uma voz encontrada num vídeo. Qual decisão?",
+    "q": "Você nêo sabe se pode usar uma voz encontrada num vídeo. Qual decisêo?",
     "opcoes": [
-      "Clonar primeiro e perguntar sobre autorização depois",
+      "Clonar primeiro e perguntar sobre autorizaçêo depois",
       "Usar mesmo assim porque a personagem será fictícia",
-      "Escolher voz própria ou autorizada e registrar a permissão"
+      "Escolher voz própria ou autorizada e registrar a permissêo"
     ],
     "correta": 2,
-    "observacao": "A pasta ilustra seleção de materiais próprios. Não representa uma licença ou autorização de terceiros.",
+    "observacao": "A pasta ilustra seleçêo de materiais próprios. Nêo representa uma licença ou autorizaçêo de terceiros.",
     "ex1": "Sofia separa pesquisa de material autorizado para gerar.",
     "ex2": "Artur preserva a origem de cada imagem usada.",
-    "calma": "Se uma licença estiver confusa, procure outra referência que você possa usar com clareza. O desafio não exige copiar uma pessoa.",
+    "calma": "Se uma licença estiver confusa, procure outra referência que você possa usar com clareza. O desafio nêo exige copiar uma pessoa.",
     "confira": "Usar identidade original e materiais com origem e permissões conferidas.",
     "tarefa": "Confira referências, direitos e dados pessoais",
     "resumo": [
@@ -138,15 +138,15 @@
       "Registro: fonte, data, uso e limite",
       "Dados: mínimo necessário e finalidade clara"
     ],
-    "tempo_pratica": "Reserve 10 minutos para este recorte. Produção, publicação e acompanhamento exigem tempo adicional.",
-    "molde": "Projeto: Lia Lume ou sua personagem\nAula: Confira referências, direitos e dados pessoais\nMaterial: próprio, autorizado ou licença compatível — <sua decisão>\nRegistro: fonte, data, uso e limite — <sua decisão>\nDados: mínimo necessário e finalidade clara — <sua decisão>\nEvidência ou arquivo:\nPróxima ação:\nPendência:",
+    "tempo_pratica": "Reserve 10 minutos para este recorte. Produçêo, publicaçêo e acompanhamento exigem tempo adicional.",
+    "molde": "Projeto: Lia Lume ou sua personagem\nAula: Confira referências, direitos e dados pessoais\nMaterial: próprio, autorizado ou licença compatível — <sua decisêo>\nRegistro: fonte, data, uso e limite — <sua decisêo>\nDados: mínimo necessário e finalidade clara — <sua decisêo>\nEvidência ou arquivo:\nPróxima açêo:\nPendência:",
     "cartoes": [
       [
-        "Você não sabe se pode usar uma voz encontrada num vídeo. Qual decisão?",
-        "Escolher voz própria ou autorizada e registrar a permissão"
+        "Você nêo sabe se pode usar uma voz encontrada num vídeo. Qual decisêo?",
+        "Escolher voz própria ou autorizada e registrar a permissêo"
       ],
       [
-        "Qual decisão orienta esta etapa?",
+        "Qual decisêo orienta esta etapa?",
         "Usar identidade original e materiais com origem e permissões conferidas."
       ],
       [
@@ -157,48 +157,48 @@
   },
   {
     "titulo": "Estude sete referências sem montar uma cópia",
-    "entrega": "organizar sete referências com observação e uma decisão própria",
-    "dor": "Juntar imagens bonitas não define um personagem. Você precisa dizer o que cada referência ajuda a decidir.",
+    "entrega": "organizar sete referências com observaçêo e uma decisêo própria",
+    "dor": "Juntar imagens bonitas nêo define um personagem. Você precisa dizer o que cada referência ajuda a decidir.",
     "antes": "Montar um painel de rostos famosos para copiar a aparência do personagem.",
     "depois": "Estudar sete funções visuais e registrar escolhas próprias para um público definido.",
     "campos": [
       "Pesquisa: sete referências com autoria e endereço",
-      "Observação: uma função por referência",
-      "Decisão: adaptação própria para uma situação de uso"
+      "Observaçêo: uma funçêo por referência",
+      "Decisêo: adaptaçêo própria para uma situaçêo de uso"
     ],
     "passos": [
       "Pesquise e registre as sete referências nas categorias propostas.",
-      "Escreva uma observação concreta sobre cada uma.",
-      "Escolha o que adaptar sem copiar identidade, texto ou composição inteira."
+      "Escreva uma observaçêo concreta sobre cada uma.",
+      "Escolha o que adaptar sem copiar identidade, texto ou composiçêo inteira."
     ],
     "pronto": "a ficha reúne sete referências e decisões próprias identificadas",
     "q": "Uma referência tem luz interessante e uma personagem reconhecível. O que estudar?",
     "opcoes": [
-      "A função da luz, criando identidade e composição próprias",
+      "A funçêo da luz, criando identidade e composiçêo próprias",
       "O rosto e a roupa inteira para reproduzir a personagem",
       "A assinatura do artista para tornar sua imagem convincente"
     ],
     "correta": 0,
-    "observacao": "Cartões de cores, texturas e objetos ilustram funções de referência. Não formam uma pesquisa real de sete autores.",
-    "ex1": "Sofia escreve a razão de cada referência entrar na ficha.",
+    "observacao": "Cartões de cores, texturas e objetos ilustram funções de referência. Nêo formam uma pesquisa real de sete autores.",
+    "ex1": "Sofia escreve a razêo de cada referência entrar na ficha.",
     "ex2": "Artur observa a luz sem copiar a pessoa retratada.",
-    "calma": "Se duas referências repetirem a mesma função, troque uma. O objetivo é ampliar decisões úteis, não colecionar imagens.",
+    "calma": "Se duas referências repetirem a mesma funçêo, troque uma. O objetivo é ampliar decisões úteis, nêo colecionar imagens.",
     "confira": "Estudar sete funções visuais e registrar escolhas próprias para um público definido.",
     "tarefa": "Estude sete referências sem montar uma cópia",
     "resumo": [
       "Pesquisa: sete referências com autoria e endereço",
-      "Observação: uma função por referência",
-      "Decisão: adaptação própria para uma situação de uso"
+      "Observaçêo: uma funçêo por referência",
+      "Decisêo: adaptaçêo própria para uma situaçêo de uso"
     ],
-    "tempo_pratica": "Reserve 10 minutos para este recorte. Produção, publicação e acompanhamento exigem tempo adicional.",
-    "molde": "Projeto: Lia Lume ou sua personagem\nAula: Estude sete referências sem montar uma cópia\nPesquisa: sete referências com autoria e endereço — <sua decisão>\nObservação: uma função por referência — <sua decisão>\nDecisão: adaptação própria para uma situação de uso — <sua decisão>\nEvidência ou arquivo:\nPróxima ação:\nPendência:",
+    "tempo_pratica": "Reserve 10 minutos para este recorte. Produçêo, publicaçêo e acompanhamento exigem tempo adicional.",
+    "molde": "Projeto: Lia Lume ou sua personagem\nAula: Estude sete referências sem montar uma cópia\nPesquisa: sete referências com autoria e endereço — <sua decisêo>\nObservaçêo: uma funçêo por referência — <sua decisêo>\nDecisêo: adaptaçêo própria para uma situaçêo de uso — <sua decisêo>\nEvidência ou arquivo:\nPróxima açêo:\nPendência:",
     "cartoes": [
       [
         "Uma referência tem luz interessante e uma personagem reconhecível. O que estudar?",
-        "A função da luz, criando identidade e composição próprias"
+        "A funçêo da luz, criando identidade e composiçêo próprias"
       ],
       [
-        "Qual decisão orienta esta etapa?",
+        "Qual decisêo orienta esta etapa?",
         "Estudar sete funções visuais e registrar escolhas próprias para um público definido."
       ],
       [
@@ -206,17 +206,17 @@
         "a ficha reúne sete referências e decisões próprias identificadas"
       ]
     ],
-    "aviso_tempo": "Faça a pesquisa de 30–45 minutos antes de organizar a ficha. Ela não está incluída no recorte de dez minutos."
+    "aviso_tempo": "Faça a pesquisa de 30–45 minutos antes de organizar a ficha. Ela nêo está incluída no recorte de dez minutos."
   },
   {
-    "titulo": "Dê uma função clara à personagem",
+    "titulo": "Dê uma funçêo clara à personagem",
     "entrega": "escrever público, benefício e três limites de conteúdo",
     "dor": "Uma personagem que fala de tudo pode ficar visualmente consistente e editorialmente confusa.",
-    "antes": "Inventar uma vida e experiências para justificar qualquer recomendação.",
-    "depois": "Definir uma função editorial e limites que orientam cada roteiro.",
+    "antes": "Inventar uma vida e experiências para justificar qualquer recomendaçêo.",
+    "depois": "Definir uma funçêo editorial e limites que orientam cada roteiro.",
     "campos": [
       "Público: adultos com mesas criativas pequenas",
-      "Benefício: ideias ilustradas de organização",
+      "Benefício: ideias ilustradas de organizaçêo",
       "Limites: sem experiência física ou credencial inventada"
     ],
     "passos": [
@@ -229,30 +229,30 @@
     "opcoes": [
       "Relatar um teste físico que só existe numa imagem gerada",
       "Comparar duas composições ilustradas de uma mesa pequena",
-      "Inventar uma certificação para recomendar qualquer produto"
+      "Inventar uma certificaçêo para recomendar qualquer produto"
     ],
     "correta": 1,
-    "observacao": "A mesa pequena representa a situação de uso escolhida. A ilustração não comprova funcionamento físico dos objetos.",
+    "observacao": "A mesa pequena representa a situaçêo de uso escolhida. A ilustraçêo nêo comprova funcionamento físico dos objetos.",
     "ex1": "Sofia escolhe temas pela promessa editorial.",
-    "ex2": "Artur separa uma proposta visual de uma demonstração real.",
-    "calma": "Se a promessa ficar ampla, escolha uma situação cotidiana. Você pode ampliar o projeto depois de entender o primeiro recorte.",
-    "confira": "Definir uma função editorial e limites que orientam cada roteiro.",
-    "tarefa": "Dê uma função clara à personagem",
+    "ex2": "Artur separa uma proposta visual de uma demonstraçêo real.",
+    "calma": "Se a promessa ficar ampla, escolha uma situaçêo cotidiana. Você pode ampliar o projeto depois de entender o primeiro recorte.",
+    "confira": "Definir uma funçêo editorial e limites que orientam cada roteiro.",
+    "tarefa": "Dê uma funçêo clara à personagem",
     "resumo": [
       "Público: adultos com mesas criativas pequenas",
-      "Benefício: ideias ilustradas de organização",
+      "Benefício: ideias ilustradas de organizaçêo",
       "Limites: sem experiência física ou credencial inventada"
     ],
-    "tempo_pratica": "Reserve 10 minutos para este recorte. Produção, publicação e acompanhamento exigem tempo adicional.",
-    "molde": "Projeto: Lia Lume ou sua personagem\nAula: Dê uma função clara à personagem\nPúblico: adultos com mesas criativas pequenas — <sua decisão>\nBenefício: ideias ilustradas de organização — <sua decisão>\nLimites: sem experiência física ou credencial inventada — <sua decisão>\nEvidência ou arquivo:\nPróxima ação:\nPendência:",
+    "tempo_pratica": "Reserve 10 minutos para este recorte. Produçêo, publicaçêo e acompanhamento exigem tempo adicional.",
+    "molde": "Projeto: Lia Lume ou sua personagem\nAula: Dê uma funçêo clara à personagem\nPúblico: adultos com mesas criativas pequenas — <sua decisêo>\nBenefício: ideias ilustradas de organizaçêo — <sua decisêo>\nLimites: sem experiência física ou credencial inventada — <sua decisêo>\nEvidência ou arquivo:\nPróxima açêo:\nPendência:",
     "cartoes": [
       [
         "Qual ideia respeita a promessa do exemplo?",
         "Comparar duas composições ilustradas de uma mesa pequena"
       ],
       [
-        "Qual decisão orienta esta etapa?",
-        "Definir uma função editorial e limites que orientam cada roteiro."
+        "Qual decisêo orienta esta etapa?",
+        "Definir uma funçêo editorial e limites que orientam cada roteiro."
       ],
       [
         "Qual evidência encerra a prática?",
@@ -263,7 +263,7 @@
   {
     "titulo": "Escreva o DNA visual que será repetido",
     "entrega": "montar uma ficha de identidade com traços fixos e variáveis",
-    "dor": "Repetir só o nome da personagem não garante o mesmo rosto, roupa ou proporção em novas imagens.",
+    "dor": "Repetir só o nome da personagem nêo garante o mesmo rosto, roupa ou proporçêo em novas imagens.",
     "antes": "Mudar rosto, roupa e estilo a cada imagem e chamar isso de consistência.",
     "depois": "Fixar traços observáveis e variar apenas elementos escolhidos da cena.",
     "campos": [
@@ -277,14 +277,14 @@
       "Escreva dois pedidos usando o mesmo bloco de identidade."
     ],
     "pronto": "a ficha distingue identidade fixa de variações planejadas",
-    "q": "Qual mudança precisa ser tratada como alteração do DNA do exemplo?",
+    "q": "Qual mudança precisa ser tratada como alteraçêo do DNA do exemplo?",
     "opcoes": [
-      "Trocar a posição do caderno mantendo a personagem",
+      "Trocar a posiçêo do caderno mantendo a personagem",
       "Usar outro enquadramento dentro da mesma linguagem",
       "Trocar o broche dourado por um símbolo vermelho diferente"
     ],
     "correta": 2,
-    "observacao": "As vistas ilustram uma ficha de personagem. Compare cabelo, roupa e broche; uma folha gerada também precisa de revisão.",
+    "observacao": "As vistas ilustram uma ficha de personagem. Compare cabelo, roupa e broche; uma folha gerada também precisa de revisêo.",
     "ex1": "Sofia limita os traços fixos ao que consegue conferir.",
     "ex2": "Artur usa a referência para comparar proporções entre cenas.",
     "calma": "Se a ficha estiver longa, preserve os traços mais reconhecíveis. Consistência começa com decisões claras e conferência visual.",
@@ -295,15 +295,15 @@
       "Variáveis: pose, objeto e cenário coerente",
       "Registro: ficha e dois pedidos de cena"
     ],
-    "tempo_pratica": "Reserve 10 minutos para este recorte. Produção, publicação e acompanhamento exigem tempo adicional.",
-    "molde": "Projeto: Lia Lume ou sua personagem\nAula: Escreva o DNA visual que será repetido\nFixos: rosto, cabelo, roupa, broche e estilo — <sua decisão>\nVariáveis: pose, objeto e cenário coerente — <sua decisão>\nRegistro: ficha e dois pedidos de cena — <sua decisão>\nEvidência ou arquivo:\nPróxima ação:\nPendência:",
+    "tempo_pratica": "Reserve 10 minutos para este recorte. Produçêo, publicaçêo e acompanhamento exigem tempo adicional.",
+    "molde": "Projeto: Lia Lume ou sua personagem\nAula: Escreva o DNA visual que será repetido\nFixos: rosto, cabelo, roupa, broche e estilo — <sua decisêo>\nVariáveis: pose, objeto e cenário coerente — <sua decisêo>\nRegistro: ficha e dois pedidos de cena — <sua decisêo>\nEvidência ou arquivo:\nPróxima açêo:\nPendência:",
     "cartoes": [
       [
-        "Qual mudança precisa ser tratada como alteração do DNA do exemplo?",
+        "Qual mudança precisa ser tratada como alteraçêo do DNA do exemplo?",
         "Trocar o broche dourado por um símbolo vermelho diferente"
       ],
       [
-        "Qual decisão orienta esta etapa?",
+        "Qual decisêo orienta esta etapa?",
         "Fixar traços observáveis e variar apenas elementos escolhidos da cena."
       ],
       [
@@ -315,47 +315,47 @@
   {
     "titulo": "Gere e aprove a imagem-base da personagem",
     "entrega": "salvar uma imagem-base real e conferir os cinco traços fixos",
-    "dor": "Sem uma referência aprovada, cada nova geração pode começar de uma identidade diferente.",
-    "antes": "Continuar com uma descrição escrita sem gerar ou conferir a personagem.",
+    "dor": "Sem uma referência aprovada, cada nova geraçêo pode começar de uma identidade diferente.",
+    "antes": "Continuar com uma descriçêo escrita sem gerar ou conferir a personagem.",
     "depois": "Salvar uma referência aprovada depois de comparar os traços definidos.",
     "campos": [
       "Entrada: ficha de identidade e fundo simples",
-      "Revisão: cinco traços, mãos e proporções",
+      "Revisêo: cinco traços, mêos e proporções",
       "Saída: imagem-base aprovada e pedido preservado"
     ],
     "passos": [
       "Gere uma imagem-base usando sua ficha de identidade.",
       "Confira os cinco traços e corrija problemas observados.",
-      "Salve a versão aprovada e o pedido na pasta do projeto."
+      "Salve a versêo aprovada e o pedido na pasta do projeto."
     ],
     "pronto": "a imagem-base existe, foi conferida e está salva com o pedido",
-    "q": "O rosto está bom, mas o broche mudou de forma. Qual decisão?",
+    "q": "O rosto está bom, mas o broche mudou de forma. Qual decisêo?",
     "opcoes": [
-      "Pedir correção do detalhe e conferir novamente antes de aprovar",
+      "Pedir correçêo do detalhe e conferir novamente antes de aprovar",
       "Ignorar o detalhe fixo porque o fundo ficou bem iluminado",
       "Trocar a ficha silenciosamente para qualquer resultado servir"
     ],
     "correta": 0,
-    "observacao": "A pose de referência mostra a personagem adulta em corpo inteiro. Confira mãos, roupa e identidade antes de usar uma imagem semelhante.",
+    "observacao": "A pose de referência mostra a personagem adulta em corpo inteiro. Confira mêos, roupa e identidade antes de usar uma imagem semelhante.",
     "ex1": "Sofia confere cinco traços antes de escolher a referência.",
-    "ex2": "Artur observa mãos e proporções além da iluminação.",
-    "calma": "Se não conseguir gerar agora, mantenha a aula pendente. Você pode revisar a ficha, mas a referência só existe quando o arquivo foi criado.",
+    "ex2": "Artur observa mêos e proporções além da iluminaçêo.",
+    "calma": "Se nêo conseguir gerar agora, mantenha a aula pendente. Você pode revisar a ficha, mas a referência só existe quando o arquivo foi criado.",
     "confira": "Salvar uma referência aprovada depois de comparar os traços definidos.",
     "tarefa": "Gere e aprove a imagem-base da personagem",
     "resumo": [
       "Entrada: ficha de identidade e fundo simples",
-      "Revisão: cinco traços, mãos e proporções",
+      "Revisêo: cinco traços, mêos e proporções",
       "Saída: imagem-base aprovada e pedido preservado"
     ],
-    "tempo_pratica": "Reserve 10 minutos para este recorte. Produção, publicação e acompanhamento exigem tempo adicional.",
-    "molde": "Projeto: Lia Lume ou sua personagem\nAula: Gere e aprove a imagem-base da personagem\nEntrada: ficha de identidade e fundo simples — <sua decisão>\nRevisão: cinco traços, mãos e proporções — <sua decisão>\nSaída: imagem-base aprovada e pedido preservado — <sua decisão>\nEvidência ou arquivo:\nPróxima ação:\nPendência:",
+    "tempo_pratica": "Reserve 10 minutos para este recorte. Produçêo, publicaçêo e acompanhamento exigem tempo adicional.",
+    "molde": "Projeto: Lia Lume ou sua personagem\nAula: Gere e aprove a imagem-base da personagem\nEntrada: ficha de identidade e fundo simples — <sua decisêo>\nRevisêo: cinco traços, mêos e proporções — <sua decisêo>\nSaída: imagem-base aprovada e pedido preservado — <sua decisêo>\nEvidência ou arquivo:\nPróxima açêo:\nPendência:",
     "cartoes": [
       [
-        "O rosto está bom, mas o broche mudou de forma. Qual decisão?",
-        "Pedir correção do detalhe e conferir novamente antes de aprovar"
+        "O rosto está bom, mas o broche mudou de forma. Qual decisêo?",
+        "Pedir correçêo do detalhe e conferir novamente antes de aprovar"
       ],
       [
-        "Qual decisão orienta esta etapa?",
+        "Qual decisêo orienta esta etapa?",
         "Salvar uma referência aprovada depois de comparar os traços definidos."
       ],
       [
@@ -363,18 +363,18 @@
         "a imagem-base existe, foi conferida e está salva com o pedido"
       ]
     ],
-    "aviso_tempo": "Geração real obrigatória. Filas, custos e correções podem exigir tempo adicional."
+    "aviso_tempo": "Geraçêo real obrigatória. Filas, custos e correções podem exigir tempo adicional."
   },
   {
     "titulo": "Produza três cenas mantendo a mesma identidade",
     "entrega": "gerar e salvar três cenas reais com a imagem-base aprovada",
-    "dor": "Um personagem consistente precisa sobreviver a mudanças de pose e cenário, não apenas repetir o mesmo retrato.",
+    "dor": "Um personagem consistente precisa sobreviver a mudanças de pose e cenário, nêo apenas repetir o mesmo retrato.",
     "antes": "Gerar cada cena sem referência e aceitar qualquer rosto parecido.",
     "depois": "Usar uma identidade aprovada e conferir os mesmos traços nas três cenas.",
     "campos": [
       "Rota: uma ferramenta com referência ou personagem",
       "Cenas: caderno, papéis e estante",
-      "Saída: três arquivos aprovados e registro de geração"
+      "Saída: três arquivos aprovados e registro de geraçêo"
     ],
     "passos": [
       "Escolha uma rota e selecione sua referência aprovada.",
@@ -382,33 +382,33 @@
       "Corrija desvios e salve três arquivos com seus pedidos."
     ],
     "pronto": "três cenas reais foram salvas e comparadas com a identidade aprovada",
-    "q": "Você criou a personagem no serviço, mas ainda não gerou cenas. O que falta?",
+    "q": "Você criou a personagem no serviço, mas ainda nêo gerou cenas. O que falta?",
     "opcoes": [
       "Marcar a série inteira como pronta porque o nome já existe",
       "Gerar, conferir e salvar os três arquivos de cena",
-      "Publicar uma promessa de imagens que ainda não foram criadas"
+      "Publicar uma promessa de imagens que ainda nêo foram criadas"
     ],
     "correta": 1,
-    "observacao": "As três cenas são exemplos gerados para o material. Elas não comprovam que o aluno produziu sua própria série.",
+    "observacao": "As três cenas sêo exemplos gerados para o material. Elas nêo comprovam que o aluno produziu sua própria série.",
     "ex1": "Sofia escolhe uma rota, sem abrir contas desnecessárias.",
     "ex2": "Artur compara cada cena com a mesma referência.",
-    "calma": "Se uma ferramenta não aceitar seu estilo, use outra rota com referência que você já domina. O critério continua sendo três arquivos conferidos.",
+    "calma": "Se uma ferramenta nêo aceitar seu estilo, use outra rota com referência que você já domina. O critério continua sendo três arquivos conferidos.",
     "confira": "Usar uma identidade aprovada e conferir os mesmos traços nas três cenas.",
     "tarefa": "Produza três cenas mantendo a mesma identidade",
     "resumo": [
       "Rota: uma ferramenta com referência ou personagem",
       "Cenas: caderno, papéis e estante",
-      "Saída: três arquivos aprovados e registro de geração"
+      "Saída: três arquivos aprovados e registro de geraçêo"
     ],
-    "tempo_pratica": "Reserve 10 minutos para este recorte. Produção, publicação e acompanhamento exigem tempo adicional.",
-    "molde": "Projeto: Lia Lume ou sua personagem\nAula: Produza três cenas mantendo a mesma identidade\nRota: uma ferramenta com referência ou personagem — <sua decisão>\nCenas: caderno, papéis e estante — <sua decisão>\nSaída: três arquivos aprovados e registro de geração — <sua decisão>\nEvidência ou arquivo:\nPróxima ação:\nPendência:",
+    "tempo_pratica": "Reserve 10 minutos para este recorte. Produçêo, publicaçêo e acompanhamento exigem tempo adicional.",
+    "molde": "Projeto: Lia Lume ou sua personagem\nAula: Produza três cenas mantendo a mesma identidade\nRota: uma ferramenta com referência ou personagem — <sua decisêo>\nCenas: caderno, papéis e estante — <sua decisêo>\nSaída: três arquivos aprovados e registro de geraçêo — <sua decisêo>\nEvidência ou arquivo:\nPróxima açêo:\nPendência:",
     "cartoes": [
       [
-        "Você criou a personagem no serviço, mas ainda não gerou cenas. O que falta?",
+        "Você criou a personagem no serviço, mas ainda nêo gerou cenas. O que falta?",
         "Gerar, conferir e salvar os três arquivos de cena"
       ],
       [
-        "Qual decisão orienta esta etapa?",
+        "Qual decisêo orienta esta etapa?",
         "Usar uma identidade aprovada e conferir os mesmos traços nas três cenas."
       ],
       [
@@ -416,52 +416,52 @@
         "três cenas reais foram salvas e comparadas com a identidade aprovada"
       ]
     ],
-    "aviso_tempo": "Três imagens reais são obrigatórias. Preparação da personagem, filas e correções exigem tempo adicional."
+    "aviso_tempo": "Três imagens reais sêo obrigatórias. Preparaçêo da personagem, filas e correções exigem tempo adicional."
   },
   {
     "titulo": "Anime um gesto simples com referência autorizada",
     "entrega": "gerar e revisar um vídeo curto da personagem em movimento",
-    "dor": "Uma imagem consistente pode perder rosto, mãos ou roupa quando começa a se mover. O primeiro teste deve ser simples.",
-    "antes": "Transferir qualquer dança encontrada sem permissão e aceitar deformações.",
+    "dor": "Uma imagem consistente pode perder rosto, mêos ou roupa quando começa a se mover. O primeiro teste deve ser simples.",
+    "antes": "Transferir qualquer dança encontrada sem permissêo e aceitar deformações.",
     "depois": "Usar um gesto autorizado, gerar o vídeo e conferir identidade em movimento.",
     "campos": [
-      "Movimento: gesto curto, câmera estável e permissão",
+      "Movimento: gesto curto, câmera estável e permissêo",
       "Entradas: vídeo de movimento e imagem da personagem",
-      "Saída: vídeo salvo com revisão de rosto, mãos e roupa"
+      "Saída: vídeo salvo com revisêo de rosto, mêos e roupa"
     ],
     "passos": [
       "Prepare ou grave uma referência curta e autorizada.",
       "Gere o movimento com a imagem-base e confira o custo antes.",
-      "Salve o vídeo, abra fora da ferramenta e registre a revisão."
+      "Salve o vídeo, abra fora da ferramenta e registre a revisêo."
     ],
     "pronto": "um vídeo real foi gerado, salvo e conferido; problemas permanecem pendentes",
-    "q": "A mão atravessa o rosto durante a animação. Como registrar a etapa?",
+    "q": "A mêo atravessa o rosto durante a animaçêo. Como registrar a etapa?",
     "opcoes": [
       "Aprovada porque a imagem inicial tinha boa qualidade",
-      "Concluída porque o serviço terminou a geração",
-      "Pendente de correção ou novo teste com movimento mais simples"
+      "Concluída porque o serviço terminou a geraçêo",
+      "Pendente de correçêo ou novo teste com movimento mais simples"
     ],
     "correta": 2,
-    "observacao": "A câmera em tripé ilustra preparação de movimento. A imagem estática não demonstra uma animação executada.",
+    "observacao": "A câmera em tripé ilustra preparaçêo de movimento. A imagem estática nêo demonstra uma animaçêo executada.",
     "ex1": "Sofia começa com um gesto que consegue avaliar.",
     "ex2": "Artur confere o arquivo completo, além do primeiro quadro.",
-    "calma": "Se o movimento estiver difícil, reduza a ação e preserve o enquadramento. Não esconda um defeito sob efeitos ou cortes sem conferir o resultado.",
+    "calma": "Se o movimento estiver difícil, reduza a açêo e preserve o enquadramento. Nêo esconda um defeito sob efeitos ou cortes sem conferir o resultado.",
     "confira": "Usar um gesto autorizado, gerar o vídeo e conferir identidade em movimento.",
     "tarefa": "Anime um gesto simples com referência autorizada",
     "resumo": [
-      "Movimento: gesto curto, câmera estável e permissão",
+      "Movimento: gesto curto, câmera estável e permissêo",
       "Entradas: vídeo de movimento e imagem da personagem",
-      "Saída: vídeo salvo com revisão de rosto, mãos e roupa"
+      "Saída: vídeo salvo com revisêo de rosto, mêos e roupa"
     ],
-    "tempo_pratica": "Reserve 10 minutos para este recorte. Produção, publicação e acompanhamento exigem tempo adicional.",
-    "molde": "Projeto: Lia Lume ou sua personagem\nAula: Anime um gesto simples com referência autorizada\nMovimento: gesto curto, câmera estável e permissão — <sua decisão>\nEntradas: vídeo de movimento e imagem da personagem — <sua decisão>\nSaída: vídeo salvo com revisão de rosto, mãos e roupa — <sua decisão>\nEvidência ou arquivo:\nPróxima ação:\nPendência:",
+    "tempo_pratica": "Reserve 10 minutos para este recorte. Produçêo, publicaçêo e acompanhamento exigem tempo adicional.",
+    "molde": "Projeto: Lia Lume ou sua personagem\nAula: Anime um gesto simples com referência autorizada\nMovimento: gesto curto, câmera estável e permissêo — <sua decisêo>\nEntradas: vídeo de movimento e imagem da personagem — <sua decisêo>\nSaída: vídeo salvo com revisêo de rosto, mêos e roupa — <sua decisêo>\nEvidência ou arquivo:\nPróxima açêo:\nPendência:",
     "cartoes": [
       [
-        "A mão atravessa o rosto durante a animação. Como registrar a etapa?",
-        "Pendente de correção ou novo teste com movimento mais simples"
+        "A mêo atravessa o rosto durante a animaçêo. Como registrar a etapa?",
+        "Pendente de correçêo ou novo teste com movimento mais simples"
       ],
       [
-        "Qual decisão orienta esta etapa?",
+        "Qual decisêo orienta esta etapa?",
         "Usar um gesto autorizado, gerar o vídeo e conferir identidade em movimento."
       ],
       [
@@ -469,53 +469,53 @@
         "um vídeo real foi gerado, salvo e conferido; problemas permanecem pendentes"
       ]
     ],
-    "aviso_tempo": "Vídeo real obrigatório. Grave a referência e reserve tempo para geração e correções além da prática curta."
+    "aviso_tempo": "Vídeo real obrigatório. Grave a referência e reserve tempo para geraçêo e correções além da prática curta."
   },
   {
     "titulo": "Prepare uma conta para uma única personagem",
-    "entrega": "configurar perfil, apresentação e acesso seguro na rede escolhida",
-    "dor": "Misturar pessoas, temas e identidades pode tornar o perfil difícil de entender antes mesmo da primeira publicação.",
+    "entrega": "configurar perfil, apresentaçêo e acesso seguro na rede escolhida",
+    "dor": "Misturar pessoas, temas e identidades pode tornar o perfil difícil de entender antes mesmo da primeira publicaçêo.",
     "antes": "Misturar várias identidades e esconder que a personagem foi criada com IA.",
-    "depois": "Usar um perfil coerente, acessível e com apresentação transparente.",
+    "depois": "Usar um perfil coerente, acessível e com apresentaçêo transparente.",
     "campos": [
       "Conta: uma personagem e uma promessa",
-      "Perfil: retrato, descrição e operação humana clara",
-      "Acesso: recuperação e proteção conferidas"
+      "Perfil: retrato, descriçêo e operaçêo humana clara",
+      "Acesso: recuperaçêo e proteçêo conferidas"
     ],
     "passos": [
       "Escolha a rede e entre numa conta autorizada para o projeto.",
-      "Configure nome, retrato e descrição de personagem virtual.",
+      "Configure nome, retrato e descriçêo de personagem virtual.",
       "Confira o perfil e registre seu endereço sem guardar senha no curso."
     ],
     "pronto": "a conta está acessível e o perfil apresenta a personagem com clareza",
-    "q": "O perfil está só desenhado num documento. A configuração da conta terminou?",
+    "q": "O perfil está só desenhado num documento. A configuraçêo da conta terminou?",
     "opcoes": [
-      "Não; é preciso acessar e conferir um perfil real",
-      "Sim; uma descrição escrita equivale a uma conta configurada",
+      "Nêo; é preciso acessar e conferir um perfil real",
+      "Sim; uma descriçêo escrita equivale a uma conta configurada",
       "Sim; basta marcar a aula como lida no navegador"
     ],
     "correta": 0,
-    "observacao": "O retrato e o aparelho representam preparação de perfil. A ilustração não é uma captura de conta criada.",
+    "observacao": "O retrato e o aparelho representam preparaçêo de perfil. A ilustraçêo nêo é uma captura de conta criada.",
     "ex1": "Sofia confere o texto do perfil antes de publicar.",
     "ex2": "Artur mantém dados de acesso fora das fichas do curso.",
-    "calma": "Se o nome desejado estiver ocupado, escolha outro original. Não imite uma conta existente para aproveitar reconhecimento alheio.",
-    "confira": "Usar um perfil coerente, acessível e com apresentação transparente.",
+    "calma": "Se o nome desejado estiver ocupado, escolha outro original. Nêo imite uma conta existente para aproveitar reconhecimento alheio.",
+    "confira": "Usar um perfil coerente, acessível e com apresentaçêo transparente.",
     "tarefa": "Prepare uma conta para uma única personagem",
     "resumo": [
       "Conta: uma personagem e uma promessa",
-      "Perfil: retrato, descrição e operação humana clara",
-      "Acesso: recuperação e proteção conferidas"
+      "Perfil: retrato, descriçêo e operaçêo humana clara",
+      "Acesso: recuperaçêo e proteçêo conferidas"
     ],
-    "tempo_pratica": "Reserve 10 minutos para este recorte. Produção, publicação e acompanhamento exigem tempo adicional.",
-    "molde": "Projeto: Lia Lume ou sua personagem\nAula: Prepare uma conta para uma única personagem\nConta: uma personagem e uma promessa — <sua decisão>\nPerfil: retrato, descrição e operação humana clara — <sua decisão>\nAcesso: recuperação e proteção conferidas — <sua decisão>\nEvidência ou arquivo:\nPróxima ação:\nPendência:",
+    "tempo_pratica": "Reserve 10 minutos para este recorte. Produçêo, publicaçêo e acompanhamento exigem tempo adicional.",
+    "molde": "Projeto: Lia Lume ou sua personagem\nAula: Prepare uma conta para uma única personagem\nConta: uma personagem e uma promessa — <sua decisêo>\nPerfil: retrato, descriçêo e operaçêo humana clara — <sua decisêo>\nAcesso: recuperaçêo e proteçêo conferidas — <sua decisêo>\nEvidência ou arquivo:\nPróxima açêo:\nPendência:",
     "cartoes": [
       [
-        "O perfil está só desenhado num documento. A configuração da conta terminou?",
-        "Não; é preciso acessar e conferir um perfil real"
+        "O perfil está só desenhado num documento. A configuraçêo da conta terminou?",
+        "Nêo; é preciso acessar e conferir um perfil real"
       ],
       [
-        "Qual decisão orienta esta etapa?",
-        "Usar um perfil coerente, acessível e com apresentação transparente."
+        "Qual decisêo orienta esta etapa?",
+        "Usar um perfil coerente, acessível e com apresentaçêo transparente."
       ],
       [
         "Qual evidência encerra a prática?",
@@ -526,13 +526,13 @@
   {
     "titulo": "Pesquise formatos e perguntas do seu público",
     "entrega": "registrar três perguntas e três formatos a partir de pesquisa real",
-    "dor": "Copiar o tema mais visto pode gerar conteúdo sem relação com a promessa que você escolheu.",
+    "dor": "Copiar o tema mais visto pode gerar conteúdo sem relaçêo com a promessa que você escolheu.",
     "antes": "Copiar um roteiro inteiro porque ele apareceu num perfil grande.",
     "depois": "Pesquisar perguntas e estruturas, criando uma resposta própria e pertinente.",
     "campos": [
       "Pesquisa: 30–45 minutos com fontes registradas",
       "Perguntas: três necessidades observáveis",
-      "Formato: comparação, passos ou bastidor"
+      "Formato: comparaçêo, passos ou bastidor"
     ],
     "passos": [
       "Observe referências e registre fontes e características.",
@@ -547,8 +547,8 @@
       "Que a mesma estrutura serve para qualquer público ou tema"
     ],
     "correta": 1,
-    "observacao": "Lia observa referências em papel. A cena ilustra pesquisa; não contém indicadores reais de uma rede.",
-    "ex1": "Sofia separa observação de hipótese antes de adaptar.",
+    "observacao": "Lia observa referências em papel. A cena ilustra pesquisa; nêo contém indicadores reais de uma rede.",
+    "ex1": "Sofia separa observaçêo de hipótese antes de adaptar.",
     "ex2": "Artur escolhe estruturas que consegue produzir com clareza.",
     "calma": "Se a pesquisa abrir temas demais, volte à promessa da personagem. Três perguntas bem escolhidas já permitem iniciar a série.",
     "confira": "Pesquisar perguntas e estruturas, criando uma resposta própria e pertinente.",
@@ -556,17 +556,17 @@
     "resumo": [
       "Pesquisa: 30–45 minutos com fontes registradas",
       "Perguntas: três necessidades observáveis",
-      "Formato: comparação, passos ou bastidor"
+      "Formato: comparaçêo, passos ou bastidor"
     ],
-    "tempo_pratica": "Reserve 10 minutos para este recorte. Produção, publicação e acompanhamento exigem tempo adicional.",
-    "molde": "Projeto: Lia Lume ou sua personagem\nAula: Pesquise formatos e perguntas do seu público\nPesquisa: 30–45 minutos com fontes registradas — <sua decisão>\nPerguntas: três necessidades observáveis — <sua decisão>\nFormato: comparação, passos ou bastidor — <sua decisão>\nEvidência ou arquivo:\nPróxima ação:\nPendência:",
+    "tempo_pratica": "Reserve 10 minutos para este recorte. Produçêo, publicaçêo e acompanhamento exigem tempo adicional.",
+    "molde": "Projeto: Lia Lume ou sua personagem\nAula: Pesquise formatos e perguntas do seu público\nPesquisa: 30–45 minutos com fontes registradas — <sua decisêo>\nPerguntas: três necessidades observáveis — <sua decisêo>\nFormato: comparaçêo, passos ou bastidor — <sua decisêo>\nEvidência ou arquivo:\nPróxima açêo:\nPendência:",
     "cartoes": [
       [
         "Uma referência tem muitas visualizações. O que você pode concluir só com isso?",
         "Que houve muitas visualizações, sem provar a causa do resultado"
       ],
       [
-        "Qual decisão orienta esta etapa?",
+        "Qual decisêo orienta esta etapa?",
         "Pesquisar perguntas e estruturas, criando uma resposta própria e pertinente."
       ],
       [
@@ -574,17 +574,17 @@
         "a ficha contém pesquisa real, três perguntas e três estruturas próprias"
       ]
     ],
-    "aviso_tempo": "Reserve 30–45 minutos para pesquisar antes da organização curta desta aula."
+    "aviso_tempo": "Reserve 30–45 minutos para pesquisar antes da organizaçêo curta desta aula."
   },
   {
     "titulo": "Organize três pilares e sete primeiras ideias",
     "entrega": "preparar uma semana de temas coerentes antes do desafio",
-    "dor": "Uma lista longa de ideias não resolve o que produzir amanhã. Você precisa de categorias e uma ordem viável.",
-    "antes": "Escolher 21 temas sem categoria, capacidade de produção ou revisão.",
+    "dor": "Uma lista longa de ideias nêo resolve o que produzir amanhê. Você precisa de categorias e uma ordem viável.",
+    "antes": "Escolher 21 temas sem categoria, capacidade de produçêo ou revisêo.",
     "depois": "Distribuir sete ideias em três pilares e preparar uma reserva revisada.",
     "campos": [
       "Pilares: três categorias ligadas à promessa",
-      "Semana: sete ideias com formato e função",
+      "Semana: sete ideias com formato e funçêo",
       "Reserva: três peças reais antes do dia 1"
     ],
     "passos": [
@@ -593,33 +593,33 @@
       "Liste as três peças da reserva e o que falta produzir."
     ],
     "pronto": "a semana está planejada e a reserva tem arquivos ou pendências identificadas",
-    "q": "Você escreveu sete temas, mas ainda não produziu os arquivos. Como registrar?",
+    "q": "Você escreveu sete temas, mas ainda nêo produziu os arquivos. Como registrar?",
     "opcoes": [
       "Como sete publicações concluídas e acessíveis",
       "Como sete resultados de audiência já observados",
-      "Como planejamento, mantendo produção e publicação pendentes"
+      "Como planejamento, mantendo produçêo e publicaçêo pendentes"
     ],
     "correta": 2,
     "observacao": "Três grupos de materiais ilustram categorias de conteúdo. As ideias e situações verdadeiras ficam no planejador.",
     "ex1": "Sofia usa pilares para escolher a próxima peça.",
     "ex2": "Artur reserva tempo para corrigir antes de iniciar a sequência.",
-    "calma": "Se a reserva não couber na sua semana, adie o início do desafio. O calendário deve acompanhar sua capacidade real de produzir.",
+    "calma": "Se a reserva nêo couber na sua semana, adie o início do desafio. O calendário deve acompanhar sua capacidade real de produzir.",
     "confira": "Distribuir sete ideias em três pilares e preparar uma reserva revisada.",
     "tarefa": "Organize três pilares e sete primeiras ideias",
     "resumo": [
       "Pilares: três categorias ligadas à promessa",
-      "Semana: sete ideias com formato e função",
+      "Semana: sete ideias com formato e funçêo",
       "Reserva: três peças reais antes do dia 1"
     ],
-    "tempo_pratica": "Reserve 10 minutos para este recorte. Produção, publicação e acompanhamento exigem tempo adicional.",
-    "molde": "Projeto: Lia Lume ou sua personagem\nAula: Organize três pilares e sete primeiras ideias\nPilares: três categorias ligadas à promessa — <sua decisão>\nSemana: sete ideias com formato e função — <sua decisão>\nReserva: três peças reais antes do dia 1 — <sua decisão>\nEvidência ou arquivo:\nPróxima ação:\nPendência:",
+    "tempo_pratica": "Reserve 10 minutos para este recorte. Produçêo, publicaçêo e acompanhamento exigem tempo adicional.",
+    "molde": "Projeto: Lia Lume ou sua personagem\nAula: Organize três pilares e sete primeiras ideias\nPilares: três categorias ligadas à promessa — <sua decisêo>\nSemana: sete ideias com formato e funçêo — <sua decisêo>\nReserva: três peças reais antes do dia 1 — <sua decisêo>\nEvidência ou arquivo:\nPróxima açêo:\nPendência:",
     "cartoes": [
       [
-        "Você escreveu sete temas, mas ainda não produziu os arquivos. Como registrar?",
-        "Como planejamento, mantendo produção e publicação pendentes"
+        "Você escreveu sete temas, mas ainda nêo produziu os arquivos. Como registrar?",
+        "Como planejamento, mantendo produçêo e publicaçêo pendentes"
       ],
       [
-        "Qual decisão orienta esta etapa?",
+        "Qual decisêo orienta esta etapa?",
         "Distribuir sete ideias em três pilares e preparar uma reserva revisada."
       ],
       [
@@ -629,128 +629,128 @@
     ]
   },
   {
-    "titulo": "Repita uma estrutura e teste uma variação",
+    "titulo": "Repita uma estrutura e teste uma variaçêo",
     "entrega": "escrever duas versões de conteúdo com uma diferença planejada",
-    "dor": "Mudar tema, duração, imagem e convite ao mesmo tempo dificulta entender o que você está tentando aprender.",
+    "dor": "Mudar tema, duraçêo, imagem e convite ao mesmo tempo dificulta entender o que você está tentando aprender.",
     "antes": "Mudar tudo e atribuir o resultado a um único detalhe sem evidência.",
-    "depois": "Planejar uma diferença observável e registrar limites da comparação.",
+    "depois": "Planejar uma diferença observável e registrar limites da comparaçêo.",
     "campos": [
-      "Estrutura: pergunta, comparação e conclusão",
-      "Variação: uma abertura diferente",
-      "Registro: hipótese e condições de observação"
+      "Estrutura: pergunta, comparaçêo e conclusêo",
+      "Variaçêo: uma abertura diferente",
+      "Registro: hipótese e condições de observaçêo"
     ],
     "passos": [
       "Escolha uma estrutura para uma ideia da semana.",
       "Escreva duas versões mudando apenas a abertura.",
       "Registre hipótese, o que permanece igual e limites do teste."
     ],
-    "pronto": "duas versões estão escritas e a diferença planejada está identificada",
-    "q": "As versões mudaram tema, duração e formato. O que você pode afirmar sobre a abertura?",
+    "pronto": "duas versões estêo escritas e a diferença planejada está identificada",
+    "q": "As versões mudaram tema, duraçêo e formato. O que você pode afirmar sobre a abertura?",
     "opcoes": [
-      "Não dá para isolar seu efeito com essa comparação",
+      "Nêo dá para isolar seu efeito com essa comparaçêo",
       "Ela foi a única causa do resultado porque veio primeiro",
       "Qualquer diferença de alcance comprova a hipótese inicial"
     ],
     "correta": 0,
-    "observacao": "As composições ilustram comparação visual. Elas não representam um teste de audiência ou resultado de distribuição.",
-    "ex1": "Sofia muda uma decisão por vez no planejamento.",
-    "ex2": "Artur registra o que não pode concluir da comparação.",
+    "observacao": "As composições ilustram comparaçêo visual. Elas nêo representam um teste de audiência ou resultado de distribuiçêo.",
+    "ex1": "Sofia muda uma decisêo por vez no planejamento.",
+    "ex2": "Artur registra o que nêo pode concluir da comparaçêo.",
     "calma": "Se o teste ficar complicado, compare clareza antes de alcance. Duas versões podem ser avaliadas pela promessa que realmente entregam.",
-    "confira": "Planejar uma diferença observável e registrar limites da comparação.",
-    "tarefa": "Repita uma estrutura e teste uma variação",
+    "confira": "Planejar uma diferença observável e registrar limites da comparaçêo.",
+    "tarefa": "Repita uma estrutura e teste uma variaçêo",
     "resumo": [
-      "Estrutura: pergunta, comparação e conclusão",
-      "Variação: uma abertura diferente",
-      "Registro: hipótese e condições de observação"
+      "Estrutura: pergunta, comparaçêo e conclusêo",
+      "Variaçêo: uma abertura diferente",
+      "Registro: hipótese e condições de observaçêo"
     ],
-    "tempo_pratica": "Reserve 10 minutos para este recorte. Produção, publicação e acompanhamento exigem tempo adicional.",
-    "molde": "Projeto: Lia Lume ou sua personagem\nAula: Repita uma estrutura e teste uma variação\nEstrutura: pergunta, comparação e conclusão — <sua decisão>\nVariação: uma abertura diferente — <sua decisão>\nRegistro: hipótese e condições de observação — <sua decisão>\nEvidência ou arquivo:\nPróxima ação:\nPendência:",
+    "tempo_pratica": "Reserve 10 minutos para este recorte. Produçêo, publicaçêo e acompanhamento exigem tempo adicional.",
+    "molde": "Projeto: Lia Lume ou sua personagem\nAula: Repita uma estrutura e teste uma variaçêo\nEstrutura: pergunta, comparaçêo e conclusêo — <sua decisêo>\nVariaçêo: uma abertura diferente — <sua decisêo>\nRegistro: hipótese e condições de observaçêo — <sua decisêo>\nEvidência ou arquivo:\nPróxima açêo:\nPendência:",
     "cartoes": [
       [
-        "As versões mudaram tema, duração e formato. O que você pode afirmar sobre a abertura?",
-        "Não dá para isolar seu efeito com essa comparação"
+        "As versões mudaram tema, duraçêo e formato. O que você pode afirmar sobre a abertura?",
+        "Nêo dá para isolar seu efeito com essa comparaçêo"
       ],
       [
-        "Qual decisão orienta esta etapa?",
-        "Planejar uma diferença observável e registrar limites da comparação."
+        "Qual decisêo orienta esta etapa?",
+        "Planejar uma diferença observável e registrar limites da comparaçêo."
       ],
       [
         "Qual evidência encerra a prática?",
-        "duas versões estão escritas e a diferença planejada está identificada"
+        "duas versões estêo escritas e a diferença planejada está identificada"
       ]
     ]
   },
   {
     "titulo": "Monte um carrossel que entrega uma ideia",
-    "entrega": "produzir quatro páginas legíveis com começo, explicação e encerramento",
-    "dor": "Uma sequência de imagens bonitas pode não ensinar nada se o leitor não souber por que passar à próxima página.",
-    "antes": "Publicar quatro imagens sem função, ordem ou texto legível.",
+    "entrega": "produzir quatro páginas legíveis com começo, explicaçêo e encerramento",
+    "dor": "Uma sequência de imagens bonitas pode nêo ensinar nada se o leitor nêo souber por que passar à próxima página.",
+    "antes": "Publicar quatro imagens sem funçêo, ordem ou texto legível.",
     "depois": "Produzir uma sequência curta que responde à pergunta e reconhece seus limites.",
     "campos": [
-      "Estrutura: pergunta, opção, critério e convite",
-      "Produção: quatro páginas no mesmo formato",
-      "Revisão: ordem, leitura e identificação"
+      "Estrutura: pergunta, opçêo, critério e convite",
+      "Produçêo: quatro páginas no mesmo formato",
+      "Revisêo: ordem, leitura e identificaçêo"
     ],
     "passos": [
       "Escreva e monte as quatro páginas com imagens autorizadas.",
       "Exporte os arquivos e confira ordem e leitura no celular.",
       "Corrija problemas e guarde o carrossel como peça pronta da reserva."
     ],
-    "pronto": "quatro páginas reais estão salvas, legíveis e na ordem correta",
-    "q": "Você terminou o roteiro, mas não exportou as páginas. A peça está pronta?",
+    "pronto": "quatro páginas reais estêo salvas, legíveis e na ordem correta",
+    "q": "Você terminou o roteiro, mas nêo exportou as páginas. A peça está pronta?",
     "opcoes": [
-      "Sim, porque as frases já estão organizadas em quatro partes",
-      "Não; faltam arquivos exportados e revisão de leitura",
+      "Sim, porque as frases já estêo organizadas em quatro partes",
+      "Nêo; faltam arquivos exportados e revisêo de leitura",
       "Sim, porque o calendário já reservou um dia para publicar"
     ],
     "correta": 1,
-    "observacao": "Os cartões ilustram uma sequência visual. O carrossel final do aluno precisa conter texto legível e identificação, conforme o roteiro.",
-    "ex1": "Sofia escreve a função de cada página antes de montar.",
+    "observacao": "Os cartões ilustram uma sequência visual. O carrossel final do aluno precisa conter texto legível e identificaçêo, conforme o roteiro.",
+    "ex1": "Sofia escreve a funçêo de cada página antes de montar.",
     "ex2": "Artur confere a sequência no celular sem ampliar.",
-    "calma": "Se a leitura ficar difícil, reduza texto e aumente a letra. Não compense uma página confusa com uma legenda ainda mais longa.",
+    "calma": "Se a leitura ficar difícil, reduza texto e aumente a letra. Nêo compense uma página confusa com uma legenda ainda mais longa.",
     "confira": "Produzir uma sequência curta que responde à pergunta e reconhece seus limites.",
     "tarefa": "Monte um carrossel que entrega uma ideia",
     "resumo": [
-      "Estrutura: pergunta, opção, critério e convite",
-      "Produção: quatro páginas no mesmo formato",
-      "Revisão: ordem, leitura e identificação"
+      "Estrutura: pergunta, opçêo, critério e convite",
+      "Produçêo: quatro páginas no mesmo formato",
+      "Revisêo: ordem, leitura e identificaçêo"
     ],
-    "tempo_pratica": "Reserve 10 minutos para este recorte. Produção, publicação e acompanhamento exigem tempo adicional.",
-    "molde": "Projeto: Lia Lume ou sua personagem\nAula: Monte um carrossel que entrega uma ideia\nEstrutura: pergunta, opção, critério e convite — <sua decisão>\nProdução: quatro páginas no mesmo formato — <sua decisão>\nRevisão: ordem, leitura e identificação — <sua decisão>\nEvidência ou arquivo:\nPróxima ação:\nPendência:",
+    "tempo_pratica": "Reserve 10 minutos para este recorte. Produçêo, publicaçêo e acompanhamento exigem tempo adicional.",
+    "molde": "Projeto: Lia Lume ou sua personagem\nAula: Monte um carrossel que entrega uma ideia\nEstrutura: pergunta, opçêo, critério e convite — <sua decisêo>\nProduçêo: quatro páginas no mesmo formato — <sua decisêo>\nRevisêo: ordem, leitura e identificaçêo — <sua decisêo>\nEvidência ou arquivo:\nPróxima açêo:\nPendência:",
     "cartoes": [
       [
-        "Você terminou o roteiro, mas não exportou as páginas. A peça está pronta?",
-        "Não; faltam arquivos exportados e revisão de leitura"
+        "Você terminou o roteiro, mas nêo exportou as páginas. A peça está pronta?",
+        "Nêo; faltam arquivos exportados e revisêo de leitura"
       ],
       [
-        "Qual decisão orienta esta etapa?",
+        "Qual decisêo orienta esta etapa?",
         "Produzir uma sequência curta que responde à pergunta e reconhece seus limites."
       ],
       [
         "Qual evidência encerra a prática?",
-        "quatro páginas reais estão salvas, legíveis e na ordem correta"
+        "quatro páginas reais estêo salvas, legíveis e na ordem correta"
       ]
     ],
-    "aviso_tempo": "Produza e exporte as quatro páginas antes da conferência curta. Diagramação e correções exigem tempo adicional."
+    "aviso_tempo": "Produza e exporte as quatro páginas antes da conferência curta. Diagramaçêo e correções exigem tempo adicional."
   },
   {
-    "titulo": "Revise identidade, promessa e retenção",
-    "entrega": "registrar uma revisão de peça real antes de colocá-la na reserva",
-    "dor": "Consistência visual e ritmo não ajudam quando a peça promete algo que não entrega ou contém um detalhe enganoso.",
-    "antes": "Chamar uma peça de validada pelo público antes de qualquer publicação.",
-    "depois": "Revisar qualidade agora e deixar métricas de audiência para a execução.",
+    "titulo": "Revise identidade, promessa e retençêo",
+    "entrega": "registrar uma revisêo de peça real antes de colocá-la na reserva",
+    "dor": "Consistência visual e ritmo nêo ajudam quando a peça promete algo que nêo entrega ou contém um detalhe enganoso.",
+    "antes": "Chamar uma peça de validada pelo público antes de qualquer publicaçêo.",
+    "depois": "Revisar qualidade agora e deixar métricas de audiência para a execuçêo.",
     "campos": [
-      "Revisão: identidade e promessa cumprida",
+      "Revisêo: identidade e promessa cumprida",
       "Ritmo: leitura e continuidade conferidas",
-      "Situação: aprovado, corrigir ou refazer"
+      "Situaçêo: aprovado, corrigir ou refazer"
     ],
     "passos": [
-      "Abra uma peça real da sua reserva em preparação.",
+      "Abra uma peça real da sua reserva em preparaçêo.",
       "Confira identidade, promessa, leitura e movimento quando houver.",
-      "Registre uma correção ou critérios aprovados e salve a versão."
+      "Registre uma correçêo ou critérios aprovados e salve a versêo."
     ],
-    "pronto": "a peça tem revisão registrada e situação verdadeira para entrar na reserva",
-    "q": "O broche de Lia virou um quadrado vermelho sem intenção. O que fazer?",
+    "pronto": "a peça tem revisêo registrada e situaçêo verdadeira para entrar na reserva",
+    "q": "O broche de Lia virou um quadrado vermelho sem intençêo. O que fazer?",
     "opcoes": [
       "Ignorar porque qualquer acessório mantém a mesma identidade",
       "Afirmar que o público aprovou a mudança sem consultar dados",
@@ -759,42 +759,42 @@
     "correta": 2,
     "observacao": "O broche diferente é um exemplo deliberado de desvio. Compare com a referência aprovada, sem confundir a imagem com teste de audiência.",
     "ex1": "Sofia verifica se a abertura foi cumprida.",
-    "ex2": "Artur separa revisão técnica de indicador que só existirá depois.",
-    "calma": "Se não encontrar defeito, não invente um. Registre quais critérios passou e mantenha a peça aprovada para publicação.",
-    "confira": "Revisar qualidade agora e deixar métricas de audiência para a execução.",
-    "tarefa": "Revise identidade, promessa e retenção",
+    "ex2": "Artur separa revisêo técnica de indicador que só existirá depois.",
+    "calma": "Se nêo encontrar defeito, nêo invente um. Registre quais critérios passou e mantenha a peça aprovada para publicaçêo.",
+    "confira": "Revisar qualidade agora e deixar métricas de audiência para a execuçêo.",
+    "tarefa": "Revise identidade, promessa e retençêo",
     "resumo": [
-      "Revisão: identidade e promessa cumprida",
+      "Revisêo: identidade e promessa cumprida",
       "Ritmo: leitura e continuidade conferidas",
-      "Situação: aprovado, corrigir ou refazer"
+      "Situaçêo: aprovado, corrigir ou refazer"
     ],
-    "tempo_pratica": "Reserve 10 minutos para este recorte. Produção, publicação e acompanhamento exigem tempo adicional.",
-    "molde": "Projeto: Lia Lume ou sua personagem\nAula: Revise identidade, promessa e retenção\nRevisão: identidade e promessa cumprida — <sua decisão>\nRitmo: leitura e continuidade conferidas — <sua decisão>\nSituação: aprovado, corrigir ou refazer — <sua decisão>\nEvidência ou arquivo:\nPróxima ação:\nPendência:",
+    "tempo_pratica": "Reserve 10 minutos para este recorte. Produçêo, publicaçêo e acompanhamento exigem tempo adicional.",
+    "molde": "Projeto: Lia Lume ou sua personagem\nAula: Revise identidade, promessa e retençêo\nRevisêo: identidade e promessa cumprida — <sua decisêo>\nRitmo: leitura e continuidade conferidas — <sua decisêo>\nSituaçêo: aprovado, corrigir ou refazer — <sua decisêo>\nEvidência ou arquivo:\nPróxima açêo:\nPendência:",
     "cartoes": [
       [
-        "O broche de Lia virou um quadrado vermelho sem intenção. O que fazer?",
+        "O broche de Lia virou um quadrado vermelho sem intençêo. O que fazer?",
         "Corrigir o detalhe ou documentar uma mudança consciente de identidade"
       ],
       [
-        "Qual decisão orienta esta etapa?",
-        "Revisar qualidade agora e deixar métricas de audiência para a execução."
+        "Qual decisêo orienta esta etapa?",
+        "Revisar qualidade agora e deixar métricas de audiência para a execuçêo."
       ],
       [
         "Qual evidência encerra a prática?",
-        "a peça tem revisão registrada e situação verdadeira para entrar na reserva"
+        "a peça tem revisêo registrada e situaçêo verdadeira para entrar na reserva"
       ]
     ]
   },
   {
     "titulo": "Prepare três caminhos de oferta sem antecipar resultados",
     "entrega": "descrever três ofertas possíveis e escolher uma para estudar",
-    "dor": "Atenção não vira receita automaticamente. Uma oferta precisa de entrega, capacidade e condições que façam sentido.",
+    "dor": "Atençêo nêo vira receita automaticamente. Uma oferta precisa de entrega, capacidade e condições que façam sentido.",
     "antes": "Anunciar qualquer produto como renda garantida para quem segue a personagem.",
     "depois": "Escolher uma oferta compatível com capacidade, direitos e utilidade real.",
     "campos": [
-      "Serviço: entrega e revisão definidas",
+      "Serviço: entrega e revisêo definidas",
       "Produto: material próprio existente",
-      "Indicação: programa autorizado e comissão identificada"
+      "Indicaçêo: programa autorizado e comissêo identificada"
     ],
     "passos": [
       "Descreva uma possibilidade para cada caminho.",
@@ -802,33 +802,33 @@
       "Escolha uma oferta real viável ou estudo fictício para o post final."
     ],
     "pronto": "existem três fichas e uma escolha com limites e pendências claros",
-    "q": "Você não participa de um programa de afiliados. Pode anunciar comissão como se já existisse?",
+    "q": "Você nêo participa de um programa de afiliados. Pode anunciar comissêo como se já existisse?",
     "opcoes": [
-      "Não; confirme a relação ou use um estudo sem parceria identificado",
+      "Nêo; confirme a relaçêo ou use um estudo sem parceria identificado",
       "Sim; basta colocar o nome do produto numa imagem gerada",
-      "Sim; o aviso de IA substitui qualquer autorização comercial"
+      "Sim; o aviso de IA substitui qualquer autorizaçêo comercial"
     ],
     "correta": 0,
-    "observacao": "As pastas representam opções de oferta. Não indicam contratos, vendas ou programas de afiliados existentes.",
+    "observacao": "As pastas representam opções de oferta. Nêo indicam contratos, vendas ou programas de afiliados existentes.",
     "ex1": "Sofia confere capacidade antes de apresentar um serviço.",
     "ex2": "Artur identifica quando a oferta ainda é apenas um estudo.",
-    "calma": "Se a oferta não estiver pronta, escolha o estudo didático. Transparência permite treinar sem criar compromisso que não consegue cumprir.",
+    "calma": "Se a oferta nêo estiver pronta, escolha o estudo didático. Transparência permite treinar sem criar compromisso que nêo consegue cumprir.",
     "confira": "Escolher uma oferta compatível com capacidade, direitos e utilidade real.",
     "tarefa": "Prepare três caminhos de oferta sem antecipar resultados",
     "resumo": [
-      "Serviço: entrega e revisão definidas",
+      "Serviço: entrega e revisêo definidas",
       "Produto: material próprio existente",
-      "Indicação: programa autorizado e comissão identificada"
+      "Indicaçêo: programa autorizado e comissêo identificada"
     ],
-    "tempo_pratica": "Reserve 10 minutos para este recorte. Produção, publicação e acompanhamento exigem tempo adicional.",
-    "molde": "Projeto: Lia Lume ou sua personagem\nAula: Prepare três caminhos de oferta sem antecipar resultados\nServiço: entrega e revisão definidas — <sua decisão>\nProduto: material próprio existente — <sua decisão>\nIndicação: programa autorizado e comissão identificada — <sua decisão>\nEvidência ou arquivo:\nPróxima ação:\nPendência:",
+    "tempo_pratica": "Reserve 10 minutos para este recorte. Produçêo, publicaçêo e acompanhamento exigem tempo adicional.",
+    "molde": "Projeto: Lia Lume ou sua personagem\nAula: Prepare três caminhos de oferta sem antecipar resultados\nServiço: entrega e revisêo definidas — <sua decisêo>\nProduto: material próprio existente — <sua decisêo>\nIndicaçêo: programa autorizado e comissêo identificada — <sua decisêo>\nEvidência ou arquivo:\nPróxima açêo:\nPendência:",
     "cartoes": [
       [
-        "Você não participa de um programa de afiliados. Pode anunciar comissão como se já existisse?",
-        "Não; confirme a relação ou use um estudo sem parceria identificado"
+        "Você nêo participa de um programa de afiliados. Pode anunciar comissêo como se já existisse?",
+        "Nêo; confirme a relaçêo ou use um estudo sem parceria identificado"
       ],
       [
-        "Qual decisão orienta esta etapa?",
+        "Qual decisêo orienta esta etapa?",
         "Escolher uma oferta compatível com capacidade, direitos e utilidade real."
       ],
       [
@@ -840,23 +840,23 @@
   {
     "titulo": "Crie um convite útil e um recurso aberto",
     "entrega": "montar uma sequência de conteúdo, recurso e próximo passo sem coleta obrigatória",
-    "dor": "Pedir contato antes de entregar algo útil pode criar atrito e uma obrigação de tratar dados que você ainda não organizou.",
+    "dor": "Pedir contato antes de entregar algo útil pode criar atrito e uma obrigaçêo de tratar dados que você ainda nêo organizou.",
     "antes": "Prometer um recurso inexistente e exigir dados sem explicar finalidade.",
     "depois": "Oferecer um material acessível e um próximo passo opcional e claro.",
     "campos": [
       "Conteúdo: uma ideia útil e identificada",
       "Recurso: ficha aberta que realmente funciona",
-      "Convite: ação clara sem pressão ou coleta obrigatória"
+      "Convite: açêo clara sem pressêo ou coleta obrigatória"
     ],
     "passos": [
       "Abra o recurso e preencha um exemplo nas suas notas.",
-      "Confira se ele ajuda a decisão prometida.",
+      "Confira se ele ajuda a decisêo prometida.",
       "Escreva um convite com endereço e próximo passo verdadeiro."
     ],
     "pronto": "o recurso foi testado e o convite corresponde ao que está disponível",
-    "q": "A ficha é aberta e não coleta dados. Qual convite descreve isso corretamente?",
+    "q": "A ficha é aberta e nêo coleta dados. Qual convite descreve isso corretamente?",
     "opcoes": [
-      "Cadastre seus documentos para receber um material que não existe",
+      "Cadastre seus documentos para receber um material que nêo existe",
       "Abra a ficha gratuita e escolha uma mudança para planejar",
       "Envie sua senha para a personagem organizar sua conta"
     ],
@@ -864,23 +864,23 @@
     "observacao": "A folha representa um recurso simples. O conteúdo legível está na página aberta de apoio, sem formulário de cadastro.",
     "ex1": "Sofia testa o material antes de escrever o convite.",
     "ex2": "Artur acessa a ficha sem fornecer dados pessoais.",
-    "calma": "Se o recurso não ajudar a promessa, simplifique ou retire o convite. Uma publicação útil pode existir sem coletar contatos.",
+    "calma": "Se o recurso nêo ajudar a promessa, simplifique ou retire o convite. Uma publicaçêo útil pode existir sem coletar contatos.",
     "confira": "Oferecer um material acessível e um próximo passo opcional e claro.",
     "tarefa": "Crie um convite útil e um recurso aberto",
     "resumo": [
       "Conteúdo: uma ideia útil e identificada",
       "Recurso: ficha aberta que realmente funciona",
-      "Convite: ação clara sem pressão ou coleta obrigatória"
+      "Convite: açêo clara sem pressêo ou coleta obrigatória"
     ],
-    "tempo_pratica": "Reserve 10 minutos para este recorte. Produção, publicação e acompanhamento exigem tempo adicional.",
-    "molde": "Projeto: Lia Lume ou sua personagem\nAula: Crie um convite útil e um recurso aberto\nConteúdo: uma ideia útil e identificada — <sua decisão>\nRecurso: ficha aberta que realmente funciona — <sua decisão>\nConvite: ação clara sem pressão ou coleta obrigatória — <sua decisão>\nEvidência ou arquivo:\nPróxima ação:\nPendência:",
+    "tempo_pratica": "Reserve 10 minutos para este recorte. Produçêo, publicaçêo e acompanhamento exigem tempo adicional.",
+    "molde": "Projeto: Lia Lume ou sua personagem\nAula: Crie um convite útil e um recurso aberto\nConteúdo: uma ideia útil e identificada — <sua decisêo>\nRecurso: ficha aberta que realmente funciona — <sua decisêo>\nConvite: açêo clara sem pressêo ou coleta obrigatória — <sua decisêo>\nEvidência ou arquivo:\nPróxima açêo:\nPendência:",
     "cartoes": [
       [
-        "A ficha é aberta e não coleta dados. Qual convite descreve isso corretamente?",
+        "A ficha é aberta e nêo coleta dados. Qual convite descreve isso corretamente?",
         "Abra a ficha gratuita e escolha uma mudança para planejar"
       ],
       [
-        "Qual decisão orienta esta etapa?",
+        "Qual decisêo orienta esta etapa?",
         "Oferecer um material acessível e um próximo passo opcional e claro."
       ],
       [
@@ -891,227 +891,227 @@
   },
   {
     "titulo": "Escolha cinco sinais e registre o que faltar",
-    "entrega": "preparar uma ficha de observação com definições e intervalos",
-    "dor": "Misturar visualizações, curtidas e receita numa única nota esconde o que você realmente sabe sobre a publicação.",
-    "antes": "Preencher valores inventados para não deixar a planilha vazia.",
+    "entrega": "preparar uma ficha de observaçêo com definições e intervalos",
+    "dor": "Misturar visualizações, curtidas e receita numa única nota esconde o que você realmente sabe sobre a publicaçêo.",
+    "antes": "Preencher valores inventados para nêo deixar a planilha vazia.",
     "depois": "Registrar definições, datas e ausência de dados com honestidade.",
     "campos": [
-      "Sinais: exposição, permanência, utilidade, interesse e resultado",
-      "Consulta: data e intervalo desde a publicação",
-      "Ausência: não disponível ou não aplicável"
+      "Sinais: exposiçêo, permanência, utilidade, interesse e resultado",
+      "Consulta: data e intervalo desde a publicaçêo",
+      "Ausência: nêo disponível ou nêo aplicável"
     ],
     "passos": [
       "Escolha um indicador possível para cada grupo.",
-      "Escreva definição, fonte e intervalo de consulta.",
-      "Deixe resultados pendentes até existir observação real."
+      "Escreva definiçêo, fonte e intervalo de consulta.",
+      "Deixe resultados pendentes até existir observaçêo real."
     ],
-    "pronto": "a ficha define cinco grupos e não confunde ausência com resultado",
-    "q": "O painel não mostra tempo de exibição. O que registrar?",
+    "pronto": "a ficha define cinco grupos e nêo confunde ausência com resultado",
+    "q": "O painel nêo mostra tempo de exibiçêo. O que registrar?",
     "opcoes": [
-      "Zero segundos, porque o campo não apareceu na tela",
+      "Zero segundos, porque o campo nêo apareceu na tela",
       "Um valor médio inventado para completar os cinco grupos",
-      "Não disponível, com a data da consulta e a fonte usada"
+      "Nêo disponível, com a data da consulta e a fonte usada"
     ],
     "correta": 2,
-    "observacao": "Os objetos são uma metáfora para grupos de indicadores. Não representam dados de uma campanha real.",
-    "ex1": "Sofia registra a definição antes de comparar números.",
-    "ex2": "Artur deixa ausências visíveis em vez de inventar precisão.",
+    "observacao": "Os objetos sêo uma metáfora para grupos de indicadores. Nêo representam dados de uma campanha real.",
+    "ex1": "Sofia registra a definiçêo antes de comparar números.",
+    "ex2": "Artur deixa ausências visíveis em vez de inventar precisêo.",
     "calma": "Se só houver dois indicadores disponíveis, registre esses dois. A estrutura de cinco grupos ajuda a reconhecer lacunas, sem preenchê-las artificialmente.",
     "confira": "Registrar definições, datas e ausência de dados com honestidade.",
     "tarefa": "Escolha cinco sinais e registre o que faltar",
     "resumo": [
-      "Sinais: exposição, permanência, utilidade, interesse e resultado",
-      "Consulta: data e intervalo desde a publicação",
-      "Ausência: não disponível ou não aplicável"
+      "Sinais: exposiçêo, permanência, utilidade, interesse e resultado",
+      "Consulta: data e intervalo desde a publicaçêo",
+      "Ausência: nêo disponível ou nêo aplicável"
     ],
-    "tempo_pratica": "Reserve 10 minutos para este recorte. Produção, publicação e acompanhamento exigem tempo adicional.",
-    "molde": "Projeto: Lia Lume ou sua personagem\nAula: Escolha cinco sinais e registre o que faltar\nSinais: exposição, permanência, utilidade, interesse e resultado — <sua decisão>\nConsulta: data e intervalo desde a publicação — <sua decisão>\nAusência: não disponível ou não aplicável — <sua decisão>\nEvidência ou arquivo:\nPróxima ação:\nPendência:",
+    "tempo_pratica": "Reserve 10 minutos para este recorte. Produçêo, publicaçêo e acompanhamento exigem tempo adicional.",
+    "molde": "Projeto: Lia Lume ou sua personagem\nAula: Escolha cinco sinais e registre o que faltar\nSinais: exposiçêo, permanência, utilidade, interesse e resultado — <sua decisêo>\nConsulta: data e intervalo desde a publicaçêo — <sua decisêo>\nAusência: nêo disponível ou nêo aplicável — <sua decisêo>\nEvidência ou arquivo:\nPróxima açêo:\nPendência:",
     "cartoes": [
       [
-        "O painel não mostra tempo de exibição. O que registrar?",
-        "Não disponível, com a data da consulta e a fonte usada"
+        "O painel nêo mostra tempo de exibiçêo. O que registrar?",
+        "Nêo disponível, com a data da consulta e a fonte usada"
       ],
       [
-        "Qual decisão orienta esta etapa?",
+        "Qual decisêo orienta esta etapa?",
         "Registrar definições, datas e ausência de dados com honestidade."
       ],
       [
         "Qual evidência encerra a prática?",
-        "a ficha define cinco grupos e não confunde ausência com resultado"
+        "a ficha define cinco grupos e nêo confunde ausência com resultado"
       ]
     ]
   },
   {
     "titulo": "Prepare o calendário de 21 dias",
-    "entrega": "preencher o acompanhamento e conferir a preparação antes do dia 1",
+    "entrega": "preencher o acompanhamento e conferir a preparaçêo antes do dia 1",
     "dor": "Começar a contar dias sem conta, arquivos ou rotina pode transformar o desafio numa sequência de pendências.",
     "antes": "Marcar 21 dias como concluídos ao preencher os temas no calendário.",
     "depois": "Conferir a reserva e registrar situações verdadeiras no acompanhamento.",
     "campos": [
-      "Preparação: conta, identidade e arquivos revisados",
+      "Preparaçêo: conta, identidade e arquivos revisados",
       "Calendário: 21 editoriais mais uma oferta adicional",
-      "Cópia: exportação local antes de depender dos registros"
+      "Cópia: exportaçêo local antes de depender dos registros"
     ],
     "passos": [
       "Confira os arquivos e produza a reserva que ainda falta.",
       "Preencha datas, temas e formatos no acompanhamento.",
-      "Exporte uma cópia e só inicie quando a preparação estiver conferida."
+      "Exporte uma cópia e só inicie quando a preparaçêo estiver conferida."
     ],
-    "pronto": "o calendário foi salvo e a preparação está conferida ou permanece pendente",
-    "q": "O acompanhamento mostra um tema em todos os dias. Isso comprova execução?",
+    "pronto": "o calendário foi salvo e a preparaçêo está conferida ou permanece pendente",
+    "q": "O acompanhamento mostra um tema em todos os dias. Isso comprova execuçêo?",
     "opcoes": [
-      "Não; arquivos e publicações precisam existir e ser conferidos",
+      "Nêo; arquivos e publicações precisam existir e ser conferidos",
       "Sim; preencher o planejamento equivale a executar o desafio",
       "Sim; o navegador publica automaticamente os temas definidos"
     ],
     "correta": 0,
     "observacao": "Cartões em grade representam planejamento. O acompanhamento editável contém os 21 registros e mantém a oferta separada.",
     "ex1": "Sofia prepara uma reserva antes de escolher o dia inicial.",
-    "ex2": "Artur exporta os registros para não depender só do navegador.",
+    "ex2": "Artur exporta os registros para nêo depender só do navegador.",
     "calma": "Se o calendário ficar pesado, simplifique formatos antes de começar. Uma imagem útil revisada pode ser melhor que um vídeo complexo ainda defeituoso.",
     "confira": "Conferir a reserva e registrar situações verdadeiras no acompanhamento.",
     "tarefa": "Prepare o calendário de 21 dias",
     "resumo": [
-      "Preparação: conta, identidade e arquivos revisados",
+      "Preparaçêo: conta, identidade e arquivos revisados",
       "Calendário: 21 editoriais mais uma oferta adicional",
-      "Cópia: exportação local antes de depender dos registros"
+      "Cópia: exportaçêo local antes de depender dos registros"
     ],
-    "tempo_pratica": "Reserve 10 minutos para este recorte. Produção, publicação e acompanhamento exigem tempo adicional.",
-    "molde": "Projeto: Lia Lume ou sua personagem\nAula: Prepare o calendário de 21 dias\nPreparação: conta, identidade e arquivos revisados — <sua decisão>\nCalendário: 21 editoriais mais uma oferta adicional — <sua decisão>\nCópia: exportação local antes de depender dos registros — <sua decisão>\nEvidência ou arquivo:\nPróxima ação:\nPendência:",
+    "tempo_pratica": "Reserve 10 minutos para este recorte. Produçêo, publicaçêo e acompanhamento exigem tempo adicional.",
+    "molde": "Projeto: Lia Lume ou sua personagem\nAula: Prepare o calendário de 21 dias\nPreparaçêo: conta, identidade e arquivos revisados — <sua decisêo>\nCalendário: 21 editoriais mais uma oferta adicional — <sua decisêo>\nCópia: exportaçêo local antes de depender dos registros — <sua decisêo>\nEvidência ou arquivo:\nPróxima açêo:\nPendência:",
     "cartoes": [
       [
-        "O acompanhamento mostra um tema em todos os dias. Isso comprova execução?",
-        "Não; arquivos e publicações precisam existir e ser conferidos"
+        "O acompanhamento mostra um tema em todos os dias. Isso comprova execuçêo?",
+        "Nêo; arquivos e publicações precisam existir e ser conferidos"
       ],
       [
-        "Qual decisão orienta esta etapa?",
+        "Qual decisêo orienta esta etapa?",
         "Conferir a reserva e registrar situações verdadeiras no acompanhamento."
       ],
       [
         "Qual evidência encerra a prática?",
-        "o calendário foi salvo e a preparação está conferida ou permanece pendente"
+        "o calendário foi salvo e a preparaçêo está conferida ou permanece pendente"
       ]
     ],
     "aviso_tempo": "Produza a reserva antes de iniciar o dia 1. O plano pode ser preenchido agora, com pendências visíveis."
   },
   {
     "titulo": "Faça revisões nos dias 7, 14 e 21",
-    "entrega": "definir três revisões semanais com evidência, limite e próxima decisão",
+    "entrega": "definir três revisões semanais com evidência, limite e próxima decisêo",
     "dor": "Continuar publicando sem olhar o processo pode repetir um problema técnico ou uma promessa pouco clara por três semanas.",
     "antes": "Preencher as revisões futuras como concluídas antes de publicar a primeira peça.",
     "depois": "Agendar consultas e registrar observações reais quando cada semana terminar.",
     "campos": [
       "Semana 1: clareza e identidade",
-      "Semana 2: formato e capacidade de produção",
-      "Semana 3: sinais, limites e próxima decisão"
+      "Semana 2: formato e capacidade de produçêo",
+      "Semana 3: sinais, limites e próxima decisêo"
     ],
     "passos": [
       "Defina as datas das revisões de sete, catorze e 21 dias.",
-      "Prepare uma pergunta para cada revisão no acompanhamento.",
+      "Prepare uma pergunta para cada revisêo no acompanhamento.",
       "Mantenha as três como pendentes até consultar evidências reais."
     ],
-    "pronto": "as revisões estão agendadas, com perguntas e situações verdadeiras",
-    "q": "Você está no dia 3. Como registrar a revisão do dia 14?",
+    "pronto": "as revisões estêo agendadas, com perguntas e situações verdadeiras",
+    "q": "Você está no dia 3. Como registrar a revisêo do dia 14?",
     "opcoes": [
       "Como concluída porque a pergunta já foi escrita",
-      "Como agendada, sem observação ou resultado inventado",
+      "Como agendada, sem observaçêo ou resultado inventado",
       "Como sucesso garantido porque o calendário está completo"
     ],
     "correta": 1,
-    "observacao": "Três grupos de cartões ilustram as ondas de revisão. Nenhum deles comprova que uma semana de execução ocorreu.",
-    "ex1": "Sofia escolhe uma mudança pequena por revisão.",
-    "ex2": "Artur registra o que ainda não sabe sobre os sinais observados.",
+    "observacao": "Três grupos de cartões ilustram as ondas de revisêo. Nenhum deles comprova que uma semana de execuçêo ocorreu.",
+    "ex1": "Sofia escolhe uma mudança pequena por revisêo.",
+    "ex2": "Artur registra o que ainda nêo sabe sobre os sinais observados.",
     "calma": "Se houver atraso, registre as datas reais. Um relato honesto do processo é mais útil que um calendário aparentemente perfeito.",
     "confira": "Agendar consultas e registrar observações reais quando cada semana terminar.",
     "tarefa": "Faça revisões nos dias 7, 14 e 21",
     "resumo": [
       "Semana 1: clareza e identidade",
-      "Semana 2: formato e capacidade de produção",
-      "Semana 3: sinais, limites e próxima decisão"
+      "Semana 2: formato e capacidade de produçêo",
+      "Semana 3: sinais, limites e próxima decisêo"
     ],
-    "tempo_pratica": "Reserve 10 minutos para este recorte. Produção, publicação e acompanhamento exigem tempo adicional.",
-    "molde": "Projeto: Lia Lume ou sua personagem\nAula: Faça revisões nos dias 7, 14 e 21\nSemana 1: clareza e identidade — <sua decisão>\nSemana 2: formato e capacidade de produção — <sua decisão>\nSemana 3: sinais, limites e próxima decisão — <sua decisão>\nEvidência ou arquivo:\nPróxima ação:\nPendência:",
+    "tempo_pratica": "Reserve 10 minutos para este recorte. Produçêo, publicaçêo e acompanhamento exigem tempo adicional.",
+    "molde": "Projeto: Lia Lume ou sua personagem\nAula: Faça revisões nos dias 7, 14 e 21\nSemana 1: clareza e identidade — <sua decisêo>\nSemana 2: formato e capacidade de produçêo — <sua decisêo>\nSemana 3: sinais, limites e próxima decisêo — <sua decisêo>\nEvidência ou arquivo:\nPróxima açêo:\nPendência:",
     "cartoes": [
       [
-        "Você está no dia 3. Como registrar a revisão do dia 14?",
-        "Como agendada, sem observação ou resultado inventado"
+        "Você está no dia 3. Como registrar a revisêo do dia 14?",
+        "Como agendada, sem observaçêo ou resultado inventado"
       ],
       [
-        "Qual decisão orienta esta etapa?",
+        "Qual decisêo orienta esta etapa?",
         "Agendar consultas e registrar observações reais quando cada semana terminar."
       ],
       [
         "Qual evidência encerra a prática?",
-        "as revisões estão agendadas, com perguntas e situações verdadeiras"
+        "as revisões estêo agendadas, com perguntas e situações verdadeiras"
       ]
     ]
   },
   {
-    "titulo": "Use uma rotina curta de produção e revisão",
-    "entrega": "registrar um procedimento repetível para uma publicação",
-    "dor": "Decidir todas as etapas do zero a cada dia aumenta o risco de esquecer identificação, direitos ou conferência do arquivo.",
+    "titulo": "Use uma rotina curta de produçêo e revisêo",
+    "entrega": "registrar um procedimento repetível para uma publicaçêo",
+    "dor": "Decidir todas as etapas do zero a cada dia aumenta o risco de esquecer identificaçêo, direitos ou conferência do arquivo.",
     "antes": "Publicar direto do gerador sem conferir arquivo, legenda ou origem dos materiais.",
-    "depois": "Seguir uma rotina que termina em revisão e registro verdadeiro.",
+    "depois": "Seguir uma rotina que termina em revisêo e registro verdadeiro.",
     "campos": [
-      "Fluxo: tema, roteiro, material, montagem, revisão e registro",
-      "Ficha: versão, fontes, identificação e convite",
+      "Fluxo: tema, roteiro, material, montagem, revisêo e registro",
+      "Ficha: versêo, fontes, identificaçêo e convite",
       "Tempo: trabalho ativo separado de filas e espera"
     ],
     "passos": [
       "Escolha uma peça real da reserva.",
-      "Percorra a rotina e preencha sua ficha de revisão.",
-      "Registre a situação atual e a próxima ação antes de publicar."
+      "Percorra a rotina e preencha sua ficha de revisêo.",
+      "Registre a situaçêo atual e a próxima açêo antes de publicar."
     ],
-    "pronto": "a peça tem ficha, situação e próximo passo registrados",
-    "q": "A geração terminou, mas a legenda e os direitos não foram conferidos. Qual situação?",
+    "pronto": "a peça tem ficha, situaçêo e próximo passo registrados",
+    "q": "A geraçêo terminou, mas a legenda e os direitos nêo foram conferidos. Qual situaçêo?",
     "opcoes": [
       "Publicado porque o arquivo já existe na ferramenta",
       "Concluído porque a imagem parece visualmente bonita",
-      "Em produção, com revisão e publicação ainda pendentes"
+      "Em produçêo, com revisêo e publicaçêo ainda pendentes"
     ],
     "correta": 2,
-    "observacao": "A folha ilustra uma revisão de processo. A ficha legível do caderno contém as etapas que você deve conferir.",
-    "ex1": "Sofia evita pular a revisão ao reaproveitar uma peça.",
+    "observacao": "A folha ilustra uma revisêo de processo. A ficha legível do caderno contém as etapas que você deve conferir.",
+    "ex1": "Sofia evita pular a revisêo ao reaproveitar uma peça.",
     "ex2": "Artur registra tempo ativo sem confundir espera com trabalho concluído.",
-    "calma": "Se a rotina tiver etapas demais, agrupe o trabalho. Preserve as conferências essenciais de mensagem, qualidade, direitos e identificação.",
-    "confira": "Seguir uma rotina que termina em revisão e registro verdadeiro.",
-    "tarefa": "Use uma rotina curta de produção e revisão",
+    "calma": "Se a rotina tiver etapas demais, agrupe o trabalho. Preserve as conferências essenciais de mensagem, qualidade, direitos e identificaçêo.",
+    "confira": "Seguir uma rotina que termina em revisêo e registro verdadeiro.",
+    "tarefa": "Use uma rotina curta de produçêo e revisêo",
     "resumo": [
-      "Fluxo: tema, roteiro, material, montagem, revisão e registro",
-      "Ficha: versão, fontes, identificação e convite",
+      "Fluxo: tema, roteiro, material, montagem, revisêo e registro",
+      "Ficha: versêo, fontes, identificaçêo e convite",
       "Tempo: trabalho ativo separado de filas e espera"
     ],
-    "tempo_pratica": "Reserve 10 minutos para este recorte. Produção, publicação e acompanhamento exigem tempo adicional.",
-    "molde": "Projeto: Lia Lume ou sua personagem\nAula: Use uma rotina curta de produção e revisão\nFluxo: tema, roteiro, material, montagem, revisão e registro — <sua decisão>\nFicha: versão, fontes, identificação e convite — <sua decisão>\nTempo: trabalho ativo separado de filas e espera — <sua decisão>\nEvidência ou arquivo:\nPróxima ação:\nPendência:",
+    "tempo_pratica": "Reserve 10 minutos para este recorte. Produçêo, publicaçêo e acompanhamento exigem tempo adicional.",
+    "molde": "Projeto: Lia Lume ou sua personagem\nAula: Use uma rotina curta de produçêo e revisêo\nFluxo: tema, roteiro, material, montagem, revisêo e registro — <sua decisêo>\nFicha: versêo, fontes, identificaçêo e convite — <sua decisêo>\nTempo: trabalho ativo separado de filas e espera — <sua decisêo>\nEvidência ou arquivo:\nPróxima açêo:\nPendência:",
     "cartoes": [
       [
-        "A geração terminou, mas a legenda e os direitos não foram conferidos. Qual situação?",
-        "Em produção, com revisão e publicação ainda pendentes"
+        "A geraçêo terminou, mas a legenda e os direitos nêo foram conferidos. Qual situaçêo?",
+        "Em produçêo, com revisêo e publicaçêo ainda pendentes"
       ],
       [
-        "Qual decisão orienta esta etapa?",
-        "Seguir uma rotina que termina em revisão e registro verdadeiro."
+        "Qual decisêo orienta esta etapa?",
+        "Seguir uma rotina que termina em revisêo e registro verdadeiro."
       ],
       [
         "Qual evidência encerra a prática?",
-        "a peça tem ficha, situação e próximo passo registrados"
+        "a peça tem ficha, situaçêo e próximo passo registrados"
       ]
     ]
   },
   {
     "titulo": "Execute as 21 publicações editoriais",
-    "entrega": "publicar e registrar 21 peças em dias reais com revisão diária",
+    "entrega": "publicar e registrar 21 peças em dias reais com revisêo diária",
     "dor": "Um desafio só produz evidência quando você sai do planejamento, publica e confere o que ficou acessível.",
     "antes": "Usar endereços de rascunho e datas inventadas para preencher a sequência.",
     "depois": "Conferir publicações reais e registrar atrasos ou lacunas com clareza.",
     "campos": [
       "Editorial: uma peça por dia, durante 21 dias",
-      "Conferência: endereço, data, identificação e arquivo",
-      "Limite: lacunas e extensão do calendário registradas"
+      "Conferência: endereço, data, identificaçêo e arquivo",
+      "Limite: lacunas e extensêo do calendário registradas"
     ],
     "passos": [
       "Publique manualmente uma peça revisada no dia previsto.",
-      "Abra a publicação e registre endereço, data e conferências.",
+      "Abra a publicaçêo e registre endereço, data e conferências.",
       "Repita nos dias reais; preserve lacunas e acompanhe até completar a série."
     ],
     "pronto": "as 21 publicações editoriais existem e o registro descreve o calendário real",
@@ -1122,26 +1122,26 @@
       "Contar a peça extra como se tivesse sido publicada no dia anterior"
     ],
     "correta": 0,
-    "observacao": "O portfólio ilustra organização da série. Ele não comprova 21 publicações ou passagem de 21 dias.",
-    "ex1": "Sofia verifica a publicação depois de sair do editor.",
+    "observacao": "O portfólio ilustra organizaçêo da série. Ele nêo comprova 21 publicações ou passagem de 21 dias.",
+    "ex1": "Sofia verifica a publicaçêo depois de sair do editor.",
     "ex2": "Artur preserva as datas reais, mesmo quando o plano muda.",
-    "calma": "Se não puder continuar num dia, registre o motivo e retome. A honestidade do acompanhamento vale mais que simular uma sequência perfeita.",
+    "calma": "Se nêo puder continuar num dia, registre o motivo e retome. A honestidade do acompanhamento vale mais que simular uma sequência perfeita.",
     "confira": "Conferir publicações reais e registrar atrasos ou lacunas com clareza.",
     "tarefa": "Execute as 21 publicações editoriais",
     "resumo": [
       "Editorial: uma peça por dia, durante 21 dias",
-      "Conferência: endereço, data, identificação e arquivo",
-      "Limite: lacunas e extensão do calendário registradas"
+      "Conferência: endereço, data, identificaçêo e arquivo",
+      "Limite: lacunas e extensêo do calendário registradas"
     ],
-    "tempo_pratica": "Reserve 10 minutos para este recorte. Produção, publicação e acompanhamento exigem tempo adicional.",
-    "molde": "Projeto: Lia Lume ou sua personagem\nAula: Execute as 21 publicações editoriais\nEditorial: uma peça por dia, durante 21 dias — <sua decisão>\nConferência: endereço, data, identificação e arquivo — <sua decisão>\nLimite: lacunas e extensão do calendário registradas — <sua decisão>\nEvidência ou arquivo:\nPróxima ação:\nPendência:",
+    "tempo_pratica": "Reserve 10 minutos para este recorte. Produçêo, publicaçêo e acompanhamento exigem tempo adicional.",
+    "molde": "Projeto: Lia Lume ou sua personagem\nAula: Execute as 21 publicações editoriais\nEditorial: uma peça por dia, durante 21 dias — <sua decisêo>\nConferência: endereço, data, identificaçêo e arquivo — <sua decisêo>\nLimite: lacunas e extensêo do calendário registradas — <sua decisêo>\nEvidência ou arquivo:\nPróxima açêo:\nPendência:",
     "cartoes": [
       [
         "Você publicou duas peças no mesmo dia para compensar uma lacuna. Como relatar?",
         "Registrar as datas reais e reconhecer que a sequência diária teve lacuna"
       ],
       [
-        "Qual decisão orienta esta etapa?",
+        "Qual decisêo orienta esta etapa?",
         "Conferir publicações reais e registrar atrasos ou lacunas com clareza."
       ],
       [
@@ -1149,16 +1149,16 @@
         "as 21 publicações editoriais existem e o registro descreve o calendário real"
       ]
     ],
-    "aviso_tempo": "Esta atividade leva 21 dias de execução. O recorte de dez minutos se repete para conferir cada publicação, depois de produzir."
+    "aviso_tempo": "Esta atividade leva 21 dias de execuçêo. O recorte de dez minutos se repete para conferir cada publicaçêo, depois de produzir."
   },
   {
     "titulo": "Publique uma oferta adicional com transparência",
     "entrega": "produzir e publicar um post de oferta ou estudo identificado",
-    "dor": "A publicação comercial precisa explicar entrega e vínculo sem transformar a personagem em uma consumidora real que nunca existiu.",
+    "dor": "A publicaçêo comercial precisa explicar entrega e vínculo sem transformar a personagem em uma consumidora real que nunca existiu.",
     "antes": "Fingir uma parceria ou um resultado de venda para tornar a oferta convincente.",
     "depois": "Publicar uma oferta viável ou estudo explícito, com vínculo e limites claros.",
     "campos": [
-      "Oferta: serviço, produto próprio ou indicação autorizada",
+      "Oferta: serviço, produto próprio ou indicaçêo autorizada",
       "Transparência: IA e natureza comercial ou estudo",
       "Registro: post adicional, endereço e data reais"
     ],
@@ -1168,33 +1168,33 @@
       "Publique, abra e registre no campo separado de oferta."
     ],
     "pronto": "o post adicional existe, foi conferido e sua natureza está identificada",
-    "q": "A oferta é apenas um exercício, sem marca contratante. Qual identificação usar?",
+    "q": "A oferta é apenas um exercício, sem marca contratante. Qual identificaçêo usar?",
     "opcoes": [
-      "Parceria oficial com uma marca que não participou",
+      "Parceria oficial com uma marca que nêo participou",
       "Estudo fictício de oferta, sem parceria comercial",
-      "Depoimento real da personagem sobre um produto não testado"
+      "Depoimento real da personagem sobre um produto nêo testado"
     ],
     "correta": 1,
-    "observacao": "A composição ilustra apresentação de serviço. Não representa uma contratação, parceria ou resultado de venda.",
+    "observacao": "A composiçêo ilustra apresentaçêo de serviço. Nêo representa uma contrataçêo, parceria ou resultado de venda.",
     "ex1": "Sofia mantém o estudo separado de uma oferta disponível de verdade.",
-    "ex2": "Artur confere o endereço final e a identificação do vínculo.",
-    "calma": "Se ainda não puder cumprir uma oferta real, use o estudo explícito. Não transforme a atividade em compromisso comercial prematuro.",
+    "ex2": "Artur confere o endereço final e a identificaçêo do vínculo.",
+    "calma": "Se ainda nêo puder cumprir uma oferta real, use o estudo explícito. Nêo transforme a atividade em compromisso comercial prematuro.",
     "confira": "Publicar uma oferta viável ou estudo explícito, com vínculo e limites claros.",
     "tarefa": "Publique uma oferta adicional com transparência",
     "resumo": [
-      "Oferta: serviço, produto próprio ou indicação autorizada",
+      "Oferta: serviço, produto próprio ou indicaçêo autorizada",
       "Transparência: IA e natureza comercial ou estudo",
       "Registro: post adicional, endereço e data reais"
     ],
-    "tempo_pratica": "Reserve 10 minutos para este recorte. Produção, publicação e acompanhamento exigem tempo adicional.",
-    "molde": "Projeto: Lia Lume ou sua personagem\nAula: Publique uma oferta adicional com transparência\nOferta: serviço, produto próprio ou indicação autorizada — <sua decisão>\nTransparência: IA e natureza comercial ou estudo — <sua decisão>\nRegistro: post adicional, endereço e data reais — <sua decisão>\nEvidência ou arquivo:\nPróxima ação:\nPendência:",
+    "tempo_pratica": "Reserve 10 minutos para este recorte. Produçêo, publicaçêo e acompanhamento exigem tempo adicional.",
+    "molde": "Projeto: Lia Lume ou sua personagem\nAula: Publique uma oferta adicional com transparência\nOferta: serviço, produto próprio ou indicaçêo autorizada — <sua decisêo>\nTransparência: IA e natureza comercial ou estudo — <sua decisêo>\nRegistro: post adicional, endereço e data reais — <sua decisêo>\nEvidência ou arquivo:\nPróxima açêo:\nPendência:",
     "cartoes": [
       [
-        "A oferta é apenas um exercício, sem marca contratante. Qual identificação usar?",
+        "A oferta é apenas um exercício, sem marca contratante. Qual identificaçêo usar?",
         "Estudo fictício de oferta, sem parceria comercial"
       ],
       [
-        "Qual decisão orienta esta etapa?",
+        "Qual decisêo orienta esta etapa?",
         "Publicar uma oferta viável ou estudo explícito, com vínculo e limites claros."
       ],
       [
@@ -1202,23 +1202,23 @@
         "o post adicional existe, foi conferido e sua natureza está identificada"
       ]
     ],
-    "aviso_tempo": "Produza o post adicional antes da conferência curta. Publicação real obrigatória; venda ou receita não são exigidas."
+    "aviso_tempo": "Produza o post adicional antes da conferência curta. Publicaçêo real obrigatória; venda ou receita nêo sêo exigidas."
   },
   {
-    "titulo": "Feche o desafio com evidências e uma decisão",
+    "titulo": "Feche o desafio com evidências e uma decisêo",
     "entrega": "revisar arquivos, 22 publicações e registros sem inventar resultados",
     "dor": "O encerramento precisa mostrar o que aconteceu, o que faltou e o que você aprendeu durante o processo.",
     "antes": "Declarar sucesso financeiro porque o calendário e as aulas foram preenchidos.",
-    "depois": "Conferir evidências, reconhecer limites e escolher uma próxima ação possível.",
+    "depois": "Conferir evidências, reconhecer limites e escolher uma próxima açêo possível.",
     "campos": [
       "Evidências: arquivos, perfil e 22 publicações",
       "Acompanhamento: três revisões e última consulta realizada",
-      "Decisão: observação, limite e próximo passo"
+      "Decisêo: observaçêo, limite e próximo passo"
     ],
     "passos": [
       "Abra os arquivos e confira os registros e endereços das publicações.",
       "Conclua as consultas previstas ou mantenha as pendências explícitas.",
-      "Exporte a cópia final e escreva uma decisão com base no que observou."
+      "Exporte a cópia final e escreva uma decisêo com base no que observou."
     ],
     "pronto": "a pasta foi conferida e o relatório distingue entrega, calendário e pendências",
     "q": "As publicações existem, mas a última consulta ainda está agendada. Como relatar?",
@@ -1228,27 +1228,27 @@
       "Como série publicada, com última consulta ainda pendente"
     ],
     "correta": 2,
-    "observacao": "Lia revisa seus materiais numa cena ilustrativa. A imagem não indica crescimento, renda ou desafio executado pelo aluno.",
-    "ex1": "Sofia escolhe uma próxima ação a partir de evidências.",
+    "observacao": "Lia revisa seus materiais numa cena ilustrativa. A imagem nêo indica crescimento, renda ou desafio executado pelo aluno.",
+    "ex1": "Sofia escolhe uma próxima açêo a partir de evidências.",
     "ex2": "Artur separa o que aconteceu do que ainda está agendado.",
-    "calma": "Se o resultado não for o esperado, preserve o registro e escolha uma mudança pequena. Aprender com um limite também orienta o próximo projeto.",
-    "confira": "Conferir evidências, reconhecer limites e escolher uma próxima ação possível.",
-    "tarefa": "Feche o desafio com evidências e uma decisão",
+    "calma": "Se o resultado nêo for o esperado, preserve o registro e escolha uma mudança pequena. Aprender com um limite também orienta o próximo projeto.",
+    "confira": "Conferir evidências, reconhecer limites e escolher uma próxima açêo possível.",
+    "tarefa": "Feche o desafio com evidências e uma decisêo",
     "resumo": [
       "Evidências: arquivos, perfil e 22 publicações",
       "Acompanhamento: três revisões e última consulta realizada",
-      "Decisão: observação, limite e próximo passo"
+      "Decisêo: observaçêo, limite e próximo passo"
     ],
-    "tempo_pratica": "Reserve 10 minutos para este recorte. Produção, publicação e acompanhamento exigem tempo adicional.",
-    "molde": "Projeto: Lia Lume ou sua personagem\nAula: Feche o desafio com evidências e uma decisão\nEvidências: arquivos, perfil e 22 publicações — <sua decisão>\nAcompanhamento: três revisões e última consulta realizada — <sua decisão>\nDecisão: observação, limite e próximo passo — <sua decisão>\nEvidência ou arquivo:\nPróxima ação:\nPendência:",
+    "tempo_pratica": "Reserve 10 minutos para este recorte. Produçêo, publicaçêo e acompanhamento exigem tempo adicional.",
+    "molde": "Projeto: Lia Lume ou sua personagem\nAula: Feche o desafio com evidências e uma decisêo\nEvidências: arquivos, perfil e 22 publicações — <sua decisêo>\nAcompanhamento: três revisões e última consulta realizada — <sua decisêo>\nDecisêo: observaçêo, limite e próximo passo — <sua decisêo>\nEvidência ou arquivo:\nPróxima açêo:\nPendência:",
     "cartoes": [
       [
         "As publicações existem, mas a última consulta ainda está agendada. Como relatar?",
         "Como série publicada, com última consulta ainda pendente"
       ],
       [
-        "Qual decisão orienta esta etapa?",
-        "Conferir evidências, reconhecer limites e escolher uma próxima ação possível."
+        "Qual decisêo orienta esta etapa?",
+        "Conferir evidências, reconhecer limites e escolher uma próxima açêo possível."
       ],
       [
         "Qual evidência encerra a prática?",

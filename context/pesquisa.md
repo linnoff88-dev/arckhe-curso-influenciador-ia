@@ -1,9 +1,9 @@
 # Fontes e limites
 
-Consulta em 25/09/2026. OpenArt Character Builder, ajuda e Influencer Studio confirmam rotas de personagem e geraÃ§Ã£o de cenas; apenas uma rota Ã© necessÃ¡ria. Kling Motion Control distingue imagem de identidade e vÃ­deo de movimento. Interfaces, disponibilidade e custos podem variar.
+Consulta em 25/09/2026. OpenArt Character Builder, ajuda e Influencer Studio confirmam rotas de personagem e geraçêo de cenas; apenas uma rota é necessária. Kling Motion Control distingue imagem de identidade e vídeo de movimento. Interfaces, disponibilidade e custos podem variar.
 
-CONAR: guia de maio2026, em vigor desde1junho2026; publicidade identificada e apresentaÃ§Ã£o verdadeira. A nota do guia nÃ£o cria obrigaÃ§Ã£o universal nova de identificaÃ§Ã£o de IA. Identificar a personagem em todos os posts Ã© regra editorial do desafio, alÃ©m das exigÃªncias especÃ­ficas de cada rede.
+CONAR: guia de maio2026, em vigor desde1junho2026; publicidade identificada e apresentaçêo verdadeira. A nota do guia nêo cria obrigaçêo universal nova de identificaçêo de IA. Identificar a personagem em todos os posts é regra editorial do desafio, além das exigências específicas de cada rede.
 
-PDF CONAR recuperado por HTTP direto apÃ³s falha do leitor web. TikTok PT redirecionou para pÃ¡gina nÃ£o acessÃ­vel ao leitor; busca em suporte oficial e newsroom confirmou identificaÃ§Ã£o de conteÃºdo realista. Limites registrados no hub WiFi.
+PDF CONAR recuperado por HTTP direto após falha do leitor web. TikTok PT redirecionou para página nêo acessível ao leitor; busca em suporte oficial e newsroom confirmou identificaçêo de conteúdo realista. Limites registrados no hub WiFi.
 
-NÃ£o foram criadas contas, publicaÃ§Ãµes, parcerias ou receitas para simular a execuÃ§Ã£o do desafio. Imagens estÃ¡ticas nÃ£o comprovam animaÃ§Ã£o. Nenhum programa de afiliaÃ§Ã£o ARCKHÉ foi presumido.
+Nêo foram criadas contas, publicações, parcerias ou receitas para simular a execuçêo do desafio. Imagens estáticas nêo comprovam animaçêo. Nenhum programa de afiliaçêo ARCKH� foi presumido.

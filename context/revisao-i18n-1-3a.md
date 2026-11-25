@@ -1,21 +1,21 @@
-# Revisão simulada das traduções EN/ES — partes 1 e 3a
+# Revisêo simulada das traduções EN/ES — partes 1 e 3a
 
 ## Cobertura e integridade
 
 - `en-1.json`: 554/554 unidades; cobertura exata e `validate()` sem erros.
 - `es-1.json`: 554/554 unidades; cobertura exata e `validate()` sem erros.
 - `en-3a.json`: 277/277 unidades; cobertura exata e `validate()` sem erros.
-- `es-3a.json`: tradução concluída pelo agente B (277/277), integrada e validada pelo coordenador; revisão em revisao-i18n-2-3b.md.
+- `es-3a.json`: traduçêo concluída pelo agente B (277/277), integrada e validada pelo coordenador; revisêo em revisao-i18n-2-3b.md.
 
-As traduções mantêm a ordem e o conteúdo dos números, placeholders, URLs, nomes de arquivo, tags e atributos HTML. Textos de instrução entre `&lt;...&gt;` foram traduzidos; o atributo `data-def` foi mantido exatamente como na fonte, pois o montador trata esse atributo separadamente. A Lia Lume continua descrita como personagem adulta fictícia. O texto não afirma que alunos publicaram, venderam ou obtiveram resultados reais.
+As traduções mantêm a ordem e o conteúdo dos números, placeholders, URLs, nomes de arquivo, tags e atributos HTML. Textos de instruçêo entre `&lt;...&gt;` foram traduzidos; o atributo `data-def` foi mantido exatamente como na fonte, pois o montador trata esse atributo separadamente. A Lia Lume continua descrita como personagem adulta fictícia. O texto nêo afirma que alunos publicaram, venderam ou obtiveram resultados reais.
 
-## Revisão simulada
+## Revisêo simulada
 
-A leitura por amostragem cobriu navegação, fichas operacionais, aulas, escolhas de atividade, chamadas para a próxima aula e instruções de preparação e execução. Os avisos distinguem origem por IA de relação comercial; as tarefas continuam no imperativo dirigido ao aluno; os estados de calendário e acompanhamento não apresentam planejamento como execução. Não identifiquei contradição material entre a fonte e os três catálogos concluídos.
+A leitura por amostragem cobriu navegaçêo, fichas operacionais, aulas, escolhas de atividade, chamadas para a próxima aula e instruções de preparaçêo e execuçêo. Os avisos distinguem origem por IA de relaçêo comercial; as tarefas continuam no imperativo dirigido ao aluno; os estados de calendário e acompanhamento nêo apresentam planejamento como execuçêo. Nêo identifiquei contradiçêo material entre a fonte e os três catálogos concluídos.
 
-A amostragem paralela de `en/es-2.json` e `en/es-3b.json` não encontrou mudança de sentido material nos exemplos lidos. As ocorrências em espanhol do título `Influenciador IA v6.2` foram confirmadas como nome do curso/marca da coleção e podem permanecer sem localização. Nenhum catálogo de B foi alterado.
+A amostragem paralela de `en/es-2.json` e `en/es-3b.json` nêo encontrou mudança de sentido material nos exemplos lidos. As ocorrências em espanhol do título `Influenciador IA v6.2` foram confirmadas como nome do curso/marca da coleçêo e podem permanecer sem localizaçêo. Nenhum catálogo de B foi alterado.
 
-Esta é uma revisão simulada durante a produção, sem avaliador humano externo. Ela não substitui leitura final após a integração dos quatro arquivos.
+Esta é uma revisêo simulada durante a produçêo, sem avaliador humano externo. Ela nêo substitui leitura final após a integraçêo dos quatro arquivos.
 
 ## Ajuste final após auditoria EN
 

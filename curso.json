@@ -3,17 +3,17 @@
   "titulo": "Influenciador IA em 21 Dias v6.2",
   "titulo_html": "Crie uma personagem. <em>Construa uma rotina.</em>",
   "curso_curto": "Influenciador IA v6.2",
-  "kicker": "CriaÃ§Ã£o v6.2 Â· 8 mÃ³dulos Â· 24 aulas",
-  "lead": "Uma personagem original, 21 publicaÃ§Ãµes editoriais e uma oferta transparente. ExecuÃ§Ã£o real, sem promessa de renda.",
+  "kicker": "Criaçêo v6.2 · 8 módulos · 24 aulas",
+  "lead": "Uma personagem original, 21 publicações editoriais e uma oferta transparente. Execuçêo real, sem promessa de renda.",
   "imagem_trilha": "assets/img/trilha.webp",
-  "alt_trilha": "Lia Lume, personagem adulta virtual, em um estÃºdio ilustrado.",
-  "rodape": "Influenciador IA v6.2 Â· ARCKHÉ AI PRO Â· <a href=\"landing.html\">sobre o curso</a>",
+  "alt_trilha": "Lia Lume, personagem adulta virtual, em um estúdio ilustrado.",
+  "rodape": "Influenciador IA v6.2 · ARCKH� AI PRO · <a href=\"landing.html\">sobre o curso</a>",
   "landing": "landing.html",
   "glossario": true,
   "modulos": [
     {
-      "titulo": "MÃ³dulo 1 Â· Originalidade e transparÃªncia",
-      "resumo": "Defina identidade, avisos e permissÃµes.",
+      "titulo": "Módulo 1 · Originalidade e transparência",
+      "resumo": "Defina identidade, avisos e permissões.",
       "aulas": [
         1,
         2,
@@ -21,8 +21,8 @@
       ]
     },
     {
-      "titulo": "MÃ³dulo 2 Â· EstratÃ©gia e DNA visual",
-      "resumo": "Pesquise sete referÃªncias e uma funÃ§Ã£o clara.",
+      "titulo": "Módulo 2 · Estratégia e DNA visual",
+      "resumo": "Pesquise sete referências e uma funçêo clara.",
       "aulas": [
         4,
         5,
@@ -30,8 +30,8 @@
       ]
     },
     {
-      "titulo": "MÃ³dulo 3 Â· Criar e animar",
-      "resumo": "Produza imagem-base, trÃªs cenas e um vÃ­deo real.",
+      "titulo": "Módulo 3 · Criar e animar",
+      "resumo": "Produza imagem-base, três cenas e um vídeo real.",
       "aulas": [
         7,
         8,
@@ -39,8 +39,8 @@
       ]
     },
     {
-      "titulo": "MÃ³dulo 4 Â· Conta e conteÃºdo",
-      "resumo": "Configure o perfil e prepare trÃªs pilares.",
+      "titulo": "Módulo 4 · Conta e conteúdo",
+      "resumo": "Configure o perfil e prepare três pilares.",
       "aulas": [
         10,
         11,
@@ -48,8 +48,8 @@
       ]
     },
     {
-      "titulo": "MÃ³dulo 5 Â· Formatos e revisÃ£o",
-      "resumo": "Teste variaÃ§Ãµes e produza um carrossel legÃ­vel.",
+      "titulo": "Módulo 5 · Formatos e revisêo",
+      "resumo": "Teste variações e produza um carrossel legível.",
       "aulas": [
         13,
         14,
@@ -57,7 +57,7 @@
       ]
     },
     {
-      "titulo": "MÃ³dulo 6 Â· Oferta e observaÃ§Ã£o",
+      "titulo": "Módulo 6 · Oferta e observaçêo",
       "resumo": "Prepare caminhos de oferta e cinco grupos de sinais.",
       "aulas": [
         16,
@@ -66,8 +66,8 @@
       ]
     },
     {
-      "titulo": "MÃ³dulo 7 Â· A rotina do desafio",
-      "resumo": "Organize reserva, calendÃ¡rio e revisÃµes semanais.",
+      "titulo": "Módulo 7 · A rotina do desafio",
+      "resumo": "Organize reserva, calendário e revisões semanais.",
       "aulas": [
         19,
         20,
@@ -75,8 +75,8 @@
       ]
     },
     {
-      "titulo": "MÃ³dulo 8 Â· 21 dias de execuÃ§Ã£o",
-      "resumo": "Publique, confira e encerre com evidÃªncias reais.",
+      "titulo": "Módulo 8 · 21 dias de execuçêo",
+      "resumo": "Publique, confira e encerre com evidências reais.",
       "aulas": [
         22,
         23,
