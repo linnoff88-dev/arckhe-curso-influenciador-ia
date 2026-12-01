@@ -2,7 +2,7 @@
 
 Data: 25/09/2026. TESTE-HUMANO.md v6. Personas: Sofia, designer de 31 anos; Artur, fotógrafo de 59 anos. Nêo programam; sabem produzir imagens e peças simples. Leitura simulada no celular, sem participantes humanos reais.
 
-Evidências: regras/contexto, HTML 22–24, caderno.html, sprint.html, recurso.html e lógica do acompanhamento; capturas de 390 px em output/curso-influenciador-ia/capturas/aula-{22,23,24}, arquivos 02, 04, 06 e 08 vistos com view_image. A imagem completa assets/img/aula-23.webp também foi inspecionada. Teste local adicional de sprint.html em Chromium a 390 px, com acessos HTTP/HTTPS bloqueados e dados fictícios em contexto descartável. Nenhuma publicaçêo ou consulta real a rede social ocorreu.
+Evidências: regras/contexto, HTML 22–24, caderno.html, sprint.html, recurso.html e lógica do acompanhamento; capturas de 390 px em output/arckhe-curso-influenciador-ia/capturas/aula-{22,23,24}, arquivos 02, 04, 06 e 08 vistos com view_image. A imagem completa assets/img/aula-23.webp também foi inspecionada. Teste local adicional de sprint.html em Chromium a 390 px, com acessos HTTP/HTTPS bloqueados e dados fictícios em contexto descartável. Nenhuma publicaçêo ou consulta real a rede social ocorreu.
 
 ## Aula 22 — Execute as 21 publicações editoriais
 

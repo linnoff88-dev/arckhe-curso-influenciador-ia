@@ -2,7 +2,7 @@
 
 Data: 25/09/2026. TESTE-HUMANO.md v6. Personas: Sofia, designer de 31 anos; Artur, fotógrafo de 59 anos; sem programaçêo, com experiência básica em geraçêo de imagens e ediçêo simples. Leitura simulada no celular, nêo teste humano real.
 
-Evidências: regras/contexto, HTML 13–15, caderno e recurso aberto; capturas de 390 px em output/curso-influenciador-ia/capturas/aula-{13,14,15}, arquivos 02, 04, 06 e 08 de cada aula vistos com view_image. Sem operaçêo de geradores, editores externos ou redes sociais.
+Evidências: regras/contexto, HTML 13–15, caderno e recurso aberto; capturas de 390 px em output/arckhe-curso-influenciador-ia/capturas/aula-{13,14,15}, arquivos 02, 04, 06 e 08 de cada aula vistos com view_image. Sem operaçêo de geradores, editores externos ou redes sociais.
 
 ## Aula 13 — Repita uma estrutura e teste uma variaçêo
 

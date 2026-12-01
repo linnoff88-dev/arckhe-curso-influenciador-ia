@@ -2,7 +2,7 @@
 
 25/09/2026. Protocolo TESTE-HUMANO.md v6 aplicado por agente, sem participantes humanos. Personas: Sofia, designer de 31 anos; Artur, fotógrafo de 59 anos. Nêo programam; usam celular e possuem a base de geraçêo de imagens e ediçêo simples declarada em context/overview.md. Nêo foram criadas contas, publicações, imagens ou campanhas nesta revisêo.
 
-Evidências: AGENTS.md, overview.md, current-state.md, HTML das aulas do bloco e capturas reais de 390 px em output/curso-influenciador-ia/capturas/aula-N/{02,04,06,08}.png, inspecionadas com view_image. As figuras estêo no passo 3; nos passos 1–2, a leitura de cinco segundos usa título e cartêo textual, sem presumir uma figura ausente. Apoios caderno.html, sprint.html, recurso.html e galeria.html lidos. O código do sprint foi lido para confirmar campos e situações; isso nêo constitui teste de execuçêo ou validaçêo de publicações reais. A auditoria de regras atuais das plataformas nêo integra esta leitura simulada.
+Evidências: AGENTS.md, overview.md, current-state.md, HTML das aulas do bloco e capturas reais de 390 px em output/arckhe-curso-influenciador-ia/capturas/aula-N/{02,04,06,08}.png, inspecionadas com view_image. As figuras estêo no passo 3; nos passos 1–2, a leitura de cinco segundos usa título e cartêo textual, sem presumir uma figura ausente. Apoios caderno.html, sprint.html, recurso.html e galeria.html lidos. O código do sprint foi lido para confirmar campos e situações; isso nêo constitui teste de execuçêo ou validaçêo de publicações reais. A auditoria de regras atuais das plataformas nêo integra esta leitura simulada.
 
 ## Aula 1 — Defina uma personagem original e transparente
 

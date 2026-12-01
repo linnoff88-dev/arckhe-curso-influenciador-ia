@@ -2,7 +2,7 @@
 
 Data: 25/09/2026. Protocolo TESTE-HUMANO.md v6. Personas: Sofia, designer de 31 anos; Artur, fotógrafo de 59 anos; nêo programam, mas sabem gerar imagens e editar peças simples, conforme o público do projeto. Leitura simulada em celular, intervalo de 15 minutos. Nêo é teste humano real.
 
-Evidências: AGENTS.md, context/overview.md e current-state.md; HTML 4–6; caderno.html, sprint.html e recurso.html; capturas de 390 px em output/curso-influenciador-ia/capturas/aula-{4,5,6}, arquivos 02, 04, 06 e 08 de cada aula vistos com view_image. Nenhum gerador ou serviço social foi operado.
+Evidências: AGENTS.md, context/overview.md e current-state.md; HTML 4–6; caderno.html, sprint.html e recurso.html; capturas de 390 px em output/arckhe-curso-influenciador-ia/capturas/aula-{4,5,6}, arquivos 02, 04, 06 e 08 de cada aula vistos com view_image. Nenhum gerador ou serviço social foi operado.
 
 ## Aula 4 — Estude sete referências sem montar uma cópia
 
