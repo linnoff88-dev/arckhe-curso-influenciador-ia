@@ -1,4 +1,4 @@
-[![arckhe-curso-influenciador-ia — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-curso-influenciador-ia/)
+[![arckhe-curso-influenciador-ia — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-curso-influenciador-ia/guia/)
 
 # Influenciador IA em 21 Dias v6.2
 
@@ -14,7 +14,7 @@ Reconstrução: python3 montar-apoio.py; python3 montar.py.
 
 ## English / Español
 
-[English](https://linnoff88-dev.github.io/arckhe-curso-influenciador-ia/en/) · [Español](https://linnoff88-dev.github.io/arckhe-curso-influenciador-ia/es/)
+[English](https://linnoff88-dev.github.io/arckhe-curso-influenciador-ia/guia/en/) · [Español](https://linnoff88-dev.github.io/arckhe-curso-influenciador-ia/guia/es/)
 
 Textos traduzidos com GPT-6 Luna por subagentes nativos da assinatura Codex, sem API externa. Ilustrações originais compartilhadas; progresso e anotações separados por idioma.
 
@@ -33,7 +33,7 @@ Evidências em `context/validacao-i18n.md`. Revisões por agentes são simuladas
 <!-- arckhe-backlink:v1 -->
 ## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-curso-influenciador-ia/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-curso-influenciador-ia/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-curso-influenciador-ia/)
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-curso-influenciador-ia/guia/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-curso-influenciador-ia/guia/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-curso-influenciador-ia/guia/)
 <!-- /arckhe-backlink:v1 -->
